@@ -1,0 +1,2001 @@
+id_lead,data_cadastro,origem,custo_aquisicao,convertido
+LEAD-0001,2023-11-24,Google Ads,16.45,False
+LEAD-0002,2023-03-13,Orgânico,0.0,False
+LEAD-0003,2023-10-07,Google Ads,14.53,False
+LEAD-0004,2023-04-22,Google Ads,15.61,False
+LEAD-0005,2023-11-29,Orgânico,0.0,False
+LEAD-0006,2023-08-18,LinkedIn,28.09,False
+LEAD-0007,2023-03-23,LinkedIn,23.4,False
+LEAD-0008,2023-06-22,Google Ads,14.28,False
+LEAD-0009,2023-06-26,LinkedIn,28.07,False
+LEAD-0010,2023-10-02,Google Ads,17.53,False
+LEAD-0011,2023-05-31,Orgânico,0.0,False
+LEAD-0012,2023-07-05,LinkedIn,27.05,False
+LEAD-0013,2023-04-27,Orgânico,0.0,True
+LEAD-0014,2023-04-30,Orgânico,0.0,False
+LEAD-0015,2023-08-21,LinkedIn,23.65,False
+LEAD-0016,2023-04-18,LinkedIn,27.02,False
+LEAD-0017,2023-02-06,LinkedIn,21.71,False
+LEAD-0018,2023-03-25,Facebook Ads,9.08,True
+LEAD-0019,2023-12-19,LinkedIn,26.85,False
+LEAD-0020,2023-01-29,Google Ads,12.19,False
+LEAD-0021,2023-05-18,Google Ads,17.48,False
+LEAD-0022,2023-06-11,Google Ads,15.0,False
+LEAD-0023,2023-11-26,Facebook Ads,9.06,False
+LEAD-0024,2023-10-15,Facebook Ads,10.99,False
+LEAD-0025,2023-10-26,Facebook Ads,8.88,True
+LEAD-0026,2023-09-18,Facebook Ads,11.02,False
+LEAD-0027,2023-03-20,LinkedIn,27.92,False
+LEAD-0028,2023-02-02,Facebook Ads,10.38,False
+LEAD-0029,2023-05-09,Indicação,0.0,True
+LEAD-0030,2023-01-06,LinkedIn,21.15,False
+LEAD-0031,2023-05-17,Orgânico,0.0,False
+LEAD-0032,2023-05-31,Facebook Ads,9.81,True
+LEAD-0033,2023-05-15,Indicação,0.0,True
+LEAD-0034,2023-09-17,Indicação,0.0,True
+LEAD-0035,2023-06-02,Orgânico,0.0,False
+LEAD-0036,2023-04-12,Google Ads,16.58,False
+LEAD-0037,2023-09-29,Indicação,0.0,False
+LEAD-0038,2023-09-08,Google Ads,17.57,False
+LEAD-0039,2023-06-07,Google Ads,13.45,False
+LEAD-0040,2023-02-10,Google Ads,14.92,False
+LEAD-0041,2023-09-30,Orgânico,0.0,False
+LEAD-0042,2023-09-01,Indicação,0.0,False
+LEAD-0043,2023-09-28,Orgânico,0.0,False
+LEAD-0044,2023-04-19,Indicação,0.0,True
+LEAD-0045,2023-12-20,Google Ads,13.87,True
+LEAD-0046,2023-11-29,Facebook Ads,11.6,False
+LEAD-0047,2023-05-07,Google Ads,14.03,False
+LEAD-0048,2023-04-28,LinkedIn,20.07,False
+LEAD-0049,2023-01-31,Google Ads,17.43,False
+LEAD-0050,2023-02-06,Facebook Ads,9.11,False
+LEAD-0051,2023-10-04,Google Ads,17.61,False
+LEAD-0052,2023-08-31,Google Ads,14.84,False
+LEAD-0053,2023-02-18,Google Ads,14.59,False
+LEAD-0054,2023-08-28,Orgânico,0.0,False
+LEAD-0055,2023-12-01,Indicação,0.0,False
+LEAD-0056,2023-07-26,Orgânico,0.0,True
+LEAD-0057,2023-02-25,Google Ads,13.14,False
+LEAD-0058,2023-08-05,Google Ads,14.78,False
+LEAD-0059,2023-02-08,Facebook Ads,11.45,False
+LEAD-0060,2023-01-26,LinkedIn,25.41,False
+LEAD-0061,2023-02-17,Indicação,0.0,True
+LEAD-0062,2023-03-27,Facebook Ads,9.93,False
+LEAD-0063,2023-01-31,Google Ads,12.01,False
+LEAD-0064,2023-08-21,Google Ads,16.18,False
+LEAD-0065,2023-10-12,LinkedIn,24.87,False
+LEAD-0066,2023-04-22,Indicação,0.0,False
+LEAD-0067,2023-10-05,Google Ads,13.88,False
+LEAD-0068,2023-09-02,Facebook Ads,11.41,False
+LEAD-0069,2023-09-18,Google Ads,13.11,False
+LEAD-0070,2023-12-12,Orgânico,0.0,False
+LEAD-0071,2023-10-19,Google Ads,15.57,False
+LEAD-0072,2023-08-03,LinkedIn,25.65,False
+LEAD-0073,2023-05-14,Google Ads,16.3,False
+LEAD-0074,2023-07-22,Google Ads,15.87,False
+LEAD-0075,2023-02-07,Google Ads,15.73,False
+LEAD-0076,2023-02-21,Google Ads,13.28,False
+LEAD-0077,2023-06-28,Orgânico,0.0,True
+LEAD-0078,2023-07-09,Google Ads,14.63,False
+LEAD-0079,2023-06-04,LinkedIn,29.87,False
+LEAD-0080,2023-01-05,LinkedIn,25.55,True
+LEAD-0081,2023-02-23,Indicação,0.0,False
+LEAD-0082,2023-03-01,Orgânico,0.0,True
+LEAD-0083,2023-03-21,Google Ads,15.63,False
+LEAD-0084,2023-04-15,LinkedIn,28.53,False
+LEAD-0085,2023-05-09,Indicação,0.0,True
+LEAD-0086,2023-02-17,LinkedIn,28.29,False
+LEAD-0087,2023-06-20,Orgânico,0.0,False
+LEAD-0088,2023-05-15,Google Ads,14.65,False
+LEAD-0089,2023-10-15,Google Ads,12.45,False
+LEAD-0090,2023-03-18,Facebook Ads,11.34,False
+LEAD-0091,2023-03-17,Facebook Ads,8.17,False
+LEAD-0092,2023-01-21,Orgânico,0.0,False
+LEAD-0093,2023-05-08,LinkedIn,23.54,False
+LEAD-0094,2023-07-28,Indicação,0.0,True
+LEAD-0095,2023-05-02,Orgânico,0.0,True
+LEAD-0096,2023-04-01,Orgânico,0.0,False
+LEAD-0097,2023-06-20,Orgânico,0.0,False
+LEAD-0098,2023-12-09,Orgânico,0.0,True
+LEAD-0099,2023-05-17,Google Ads,16.21,False
+LEAD-0100,2023-01-20,Orgânico,0.0,False
+LEAD-0101,2023-08-24,Facebook Ads,11.28,False
+LEAD-0102,2023-04-25,Google Ads,13.16,False
+LEAD-0103,2023-02-05,Indicação,0.0,False
+LEAD-0104,2023-11-25,Facebook Ads,10.72,False
+LEAD-0105,2023-06-19,Indicação,0.0,False
+LEAD-0106,2023-05-14,Google Ads,17.78,False
+LEAD-0107,2023-02-25,LinkedIn,23.46,False
+LEAD-0108,2023-08-12,LinkedIn,25.11,False
+LEAD-0109,2023-10-23,Google Ads,12.27,False
+LEAD-0110,2023-09-24,Indicação,0.0,False
+LEAD-0111,2023-12-10,Google Ads,14.59,True
+LEAD-0112,2023-06-19,LinkedIn,26.63,False
+LEAD-0113,2023-06-03,Facebook Ads,10.67,False
+LEAD-0114,2023-12-23,Google Ads,12.76,False
+LEAD-0115,2023-07-14,LinkedIn,29.03,False
+LEAD-0116,2023-06-04,Facebook Ads,11.33,False
+LEAD-0117,2023-04-18,Facebook Ads,10.32,False
+LEAD-0118,2023-08-27,Facebook Ads,10.7,False
+LEAD-0119,2023-03-28,LinkedIn,22.84,False
+LEAD-0120,2023-11-14,Facebook Ads,11.27,False
+LEAD-0121,2023-12-11,Facebook Ads,11.23,False
+LEAD-0122,2023-01-24,Google Ads,14.85,False
+LEAD-0123,2023-02-07,Facebook Ads,11.54,False
+LEAD-0124,2023-12-23,Facebook Ads,9.6,False
+LEAD-0125,2023-12-19,Google Ads,16.51,False
+LEAD-0126,2023-02-24,Orgânico,0.0,False
+LEAD-0127,2023-12-23,Facebook Ads,8.2,False
+LEAD-0128,2023-03-04,Facebook Ads,11.21,False
+LEAD-0129,2023-10-14,LinkedIn,29.5,False
+LEAD-0130,2023-11-10,Orgânico,0.0,True
+LEAD-0131,2023-08-07,Orgânico,0.0,False
+LEAD-0132,2023-03-23,Orgânico,0.0,False
+LEAD-0133,2023-05-13,Orgânico,0.0,True
+LEAD-0134,2023-05-22,Orgânico,0.0,False
+LEAD-0135,2023-11-17,Google Ads,14.64,False
+LEAD-0136,2023-05-01,Google Ads,13.92,False
+LEAD-0137,2023-03-12,Google Ads,14.3,False
+LEAD-0138,2023-04-20,Google Ads,14.45,False
+LEAD-0139,2023-08-01,Google Ads,17.0,False
+LEAD-0140,2023-10-27,Indicação,0.0,False
+LEAD-0141,2023-10-22,Facebook Ads,8.02,False
+LEAD-0142,2023-07-19,Orgânico,0.0,True
+LEAD-0143,2023-08-03,Facebook Ads,10.94,False
+LEAD-0144,2023-04-23,Facebook Ads,9.09,False
+LEAD-0145,2023-07-19,Facebook Ads,10.72,False
+LEAD-0146,2023-03-26,Orgânico,0.0,True
+LEAD-0147,2023-11-15,Facebook Ads,11.63,False
+LEAD-0148,2023-12-06,Google Ads,15.86,False
+LEAD-0149,2023-08-25,Google Ads,13.56,False
+LEAD-0150,2023-08-21,Facebook Ads,11.04,False
+LEAD-0151,2023-08-04,Google Ads,12.49,False
+LEAD-0152,2023-10-04,Google Ads,17.71,False
+LEAD-0153,2023-02-05,Orgânico,0.0,False
+LEAD-0154,2023-01-16,Indicação,0.0,False
+LEAD-0155,2023-01-11,LinkedIn,22.39,False
+LEAD-0156,2023-02-28,LinkedIn,22.18,False
+LEAD-0157,2023-07-08,Google Ads,15.64,False
+LEAD-0158,2023-02-28,Orgânico,0.0,False
+LEAD-0159,2023-06-09,Google Ads,12.15,False
+LEAD-0160,2023-12-13,Indicação,0.0,False
+LEAD-0161,2023-04-12,Google Ads,16.14,False
+LEAD-0162,2023-02-22,LinkedIn,23.02,False
+LEAD-0163,2023-03-03,Orgânico,0.0,False
+LEAD-0164,2023-01-22,Facebook Ads,9.71,False
+LEAD-0165,2023-09-17,LinkedIn,20.13,False
+LEAD-0166,2023-09-08,Google Ads,17.76,False
+LEAD-0167,2023-08-24,Orgânico,0.0,False
+LEAD-0168,2023-09-25,Indicação,0.0,False
+LEAD-0169,2023-10-03,Orgânico,0.0,False
+LEAD-0170,2023-10-31,Google Ads,17.11,False
+LEAD-0171,2023-02-14,Google Ads,14.7,False
+LEAD-0172,2023-10-19,LinkedIn,23.79,False
+LEAD-0173,2023-06-16,Google Ads,13.27,False
+LEAD-0174,2023-06-24,Google Ads,15.58,False
+LEAD-0175,2023-10-12,Google Ads,17.69,False
+LEAD-0176,2023-07-28,Facebook Ads,11.03,False
+LEAD-0177,2023-11-27,Orgânico,0.0,False
+LEAD-0178,2023-01-09,Google Ads,13.33,False
+LEAD-0179,2023-06-06,LinkedIn,23.69,False
+LEAD-0180,2023-06-26,Facebook Ads,10.98,False
+LEAD-0181,2023-12-26,Facebook Ads,9.23,False
+LEAD-0182,2023-04-09,Facebook Ads,10.97,True
+LEAD-0183,2023-12-20,Google Ads,13.3,False
+LEAD-0184,2023-10-29,Indicação,0.0,False
+LEAD-0185,2023-05-25,Indicação,0.0,True
+LEAD-0186,2023-06-01,Google Ads,13.08,False
+LEAD-0187,2023-10-01,Google Ads,12.27,False
+LEAD-0188,2023-05-30,LinkedIn,21.26,False
+LEAD-0189,2023-09-09,Google Ads,12.07,False
+LEAD-0190,2023-09-03,Facebook Ads,8.74,False
+LEAD-0191,2023-09-02,Google Ads,12.39,False
+LEAD-0192,2023-10-23,LinkedIn,20.54,False
+LEAD-0193,2023-10-16,Indicação,0.0,False
+LEAD-0194,2023-05-08,Google Ads,16.59,False
+LEAD-0195,2023-11-13,Google Ads,15.14,False
+LEAD-0196,2023-08-15,Google Ads,15.53,False
+LEAD-0197,2023-10-19,LinkedIn,26.1,False
+LEAD-0198,2023-04-17,LinkedIn,22.65,False
+LEAD-0199,2023-05-03,Google Ads,12.45,False
+LEAD-0200,2023-08-19,LinkedIn,24.7,False
+LEAD-0201,2023-05-28,Orgânico,0.0,True
+LEAD-0202,2023-08-21,Google Ads,13.4,False
+LEAD-0203,2023-11-17,LinkedIn,28.04,False
+LEAD-0204,2023-02-28,Facebook Ads,10.59,True
+LEAD-0205,2023-03-14,Google Ads,13.0,False
+LEAD-0206,2023-10-19,Indicação,0.0,False
+LEAD-0207,2023-08-28,LinkedIn,27.0,True
+LEAD-0208,2023-09-14,Facebook Ads,9.75,False
+LEAD-0209,2023-08-10,Orgânico,0.0,False
+LEAD-0210,2023-01-14,Google Ads,17.77,False
+LEAD-0211,2023-10-22,LinkedIn,20.21,False
+LEAD-0212,2023-05-18,LinkedIn,27.63,False
+LEAD-0213,2023-09-23,LinkedIn,29.16,False
+LEAD-0214,2023-10-27,Facebook Ads,11.26,True
+LEAD-0215,2023-08-29,Facebook Ads,9.33,False
+LEAD-0216,2023-03-24,Facebook Ads,10.77,False
+LEAD-0217,2023-07-25,Orgânico,0.0,False
+LEAD-0218,2023-08-21,Google Ads,13.51,False
+LEAD-0219,2023-07-26,Orgânico,0.0,True
+LEAD-0220,2023-01-01,LinkedIn,25.43,False
+LEAD-0221,2023-04-07,Facebook Ads,10.49,False
+LEAD-0222,2023-08-15,Orgânico,0.0,False
+LEAD-0223,2023-10-09,Google Ads,13.73,False
+LEAD-0224,2023-09-06,Google Ads,17.84,False
+LEAD-0225,2023-05-03,Orgânico,0.0,False
+LEAD-0226,2023-01-08,LinkedIn,20.93,True
+LEAD-0227,2023-02-28,Facebook Ads,8.47,False
+LEAD-0228,2023-09-13,Indicação,0.0,False
+LEAD-0229,2023-12-28,Google Ads,17.01,True
+LEAD-0230,2023-05-05,Facebook Ads,8.58,False
+LEAD-0231,2023-11-03,Facebook Ads,11.52,False
+LEAD-0232,2023-05-22,Orgânico,0.0,True
+LEAD-0233,2023-06-24,Indicação,0.0,False
+LEAD-0234,2023-01-02,Google Ads,13.79,False
+LEAD-0235,2023-12-04,Facebook Ads,8.59,False
+LEAD-0236,2023-06-26,Facebook Ads,11.05,False
+LEAD-0237,2023-06-14,Orgânico,0.0,True
+LEAD-0238,2023-05-03,LinkedIn,22.34,False
+LEAD-0239,2023-01-23,Facebook Ads,9.89,True
+LEAD-0240,2023-07-15,Facebook Ads,10.65,False
+LEAD-0241,2023-03-19,Facebook Ads,8.15,False
+LEAD-0242,2023-10-30,Facebook Ads,8.4,False
+LEAD-0243,2023-02-21,Facebook Ads,9.83,False
+LEAD-0244,2023-07-29,Orgânico,0.0,True
+LEAD-0245,2023-02-08,Facebook Ads,11.88,False
+LEAD-0246,2023-12-21,Facebook Ads,8.32,False
+LEAD-0247,2023-12-12,Orgânico,0.0,False
+LEAD-0248,2023-06-12,LinkedIn,28.87,False
+LEAD-0249,2023-10-05,Google Ads,12.41,False
+LEAD-0250,2023-05-28,Indicação,0.0,True
+LEAD-0251,2023-08-11,Indicação,0.0,True
+LEAD-0252,2023-12-27,Orgânico,0.0,False
+LEAD-0253,2023-12-22,Google Ads,12.17,False
+LEAD-0254,2023-01-29,Google Ads,14.25,False
+LEAD-0255,2023-09-29,Facebook Ads,10.73,False
+LEAD-0256,2023-03-31,Google Ads,17.23,False
+LEAD-0257,2023-05-04,Facebook Ads,10.33,False
+LEAD-0258,2023-11-23,Google Ads,13.53,False
+LEAD-0259,2023-08-27,Indicação,0.0,False
+LEAD-0260,2023-03-22,Google Ads,17.67,True
+LEAD-0261,2023-06-03,LinkedIn,24.24,False
+LEAD-0262,2023-06-04,Google Ads,14.31,False
+LEAD-0263,2023-05-02,Facebook Ads,9.44,False
+LEAD-0264,2023-12-25,Google Ads,17.87,False
+LEAD-0265,2023-05-21,Google Ads,17.19,False
+LEAD-0266,2023-01-26,Indicação,0.0,True
+LEAD-0267,2023-05-27,Orgânico,0.0,False
+LEAD-0268,2023-06-30,Google Ads,13.14,False
+LEAD-0269,2023-12-04,LinkedIn,21.37,False
+LEAD-0270,2023-11-18,LinkedIn,23.09,False
+LEAD-0271,2023-10-24,Facebook Ads,8.53,True
+LEAD-0272,2023-06-17,Orgânico,0.0,False
+LEAD-0273,2023-03-09,Orgânico,0.0,True
+LEAD-0274,2023-07-07,Facebook Ads,11.65,False
+LEAD-0275,2023-05-12,Indicação,0.0,True
+LEAD-0276,2023-06-01,Orgânico,0.0,False
+LEAD-0277,2023-02-28,Facebook Ads,8.3,False
+LEAD-0278,2023-04-26,Orgânico,0.0,True
+LEAD-0279,2023-07-23,Indicação,0.0,True
+LEAD-0280,2023-07-07,Google Ads,14.37,False
+LEAD-0281,2023-03-05,Facebook Ads,10.69,False
+LEAD-0282,2023-10-27,Facebook Ads,10.55,False
+LEAD-0283,2023-12-12,Google Ads,12.15,False
+LEAD-0284,2023-10-15,Facebook Ads,10.44,False
+LEAD-0285,2023-11-22,Orgânico,0.0,True
+LEAD-0286,2023-06-04,LinkedIn,21.17,False
+LEAD-0287,2023-01-20,Facebook Ads,9.97,False
+LEAD-0288,2023-10-03,Google Ads,14.72,False
+LEAD-0289,2023-12-23,Indicação,0.0,False
+LEAD-0290,2023-03-21,Orgânico,0.0,False
+LEAD-0291,2023-09-08,LinkedIn,29.39,False
+LEAD-0292,2023-12-20,Facebook Ads,9.77,True
+LEAD-0293,2023-07-05,Google Ads,16.11,False
+LEAD-0294,2023-11-27,Facebook Ads,9.59,False
+LEAD-0295,2023-03-04,Indicação,0.0,True
+LEAD-0296,2023-02-16,LinkedIn,26.42,False
+LEAD-0297,2023-01-11,Google Ads,14.0,True
+LEAD-0298,2023-10-17,Google Ads,16.98,False
+LEAD-0299,2023-10-28,Google Ads,17.22,False
+LEAD-0300,2023-03-17,Orgânico,0.0,False
+LEAD-0301,2023-05-22,Orgânico,0.0,False
+LEAD-0302,2023-03-08,Facebook Ads,11.19,False
+LEAD-0303,2023-01-14,Google Ads,14.15,False
+LEAD-0304,2023-10-29,Facebook Ads,8.7,False
+LEAD-0305,2023-08-04,Facebook Ads,10.98,False
+LEAD-0306,2023-07-05,Facebook Ads,8.44,False
+LEAD-0307,2023-11-11,Google Ads,16.7,False
+LEAD-0308,2023-09-24,Facebook Ads,10.57,False
+LEAD-0309,2023-09-03,Orgânico,0.0,False
+LEAD-0310,2023-02-25,Facebook Ads,11.64,False
+LEAD-0311,2023-02-11,Facebook Ads,8.59,False
+LEAD-0312,2023-11-16,LinkedIn,25.48,False
+LEAD-0313,2023-11-02,Facebook Ads,9.81,False
+LEAD-0314,2023-02-20,Orgânico,0.0,False
+LEAD-0315,2023-12-02,LinkedIn,27.69,False
+LEAD-0316,2023-04-21,Facebook Ads,11.55,False
+LEAD-0317,2023-08-21,Facebook Ads,10.92,False
+LEAD-0318,2023-06-10,LinkedIn,23.74,False
+LEAD-0319,2023-08-31,Google Ads,16.99,False
+LEAD-0320,2023-02-19,Orgânico,0.0,False
+LEAD-0321,2023-03-08,LinkedIn,25.86,False
+LEAD-0322,2023-06-18,LinkedIn,24.11,False
+LEAD-0323,2023-08-05,Orgânico,0.0,True
+LEAD-0324,2023-05-28,LinkedIn,23.52,False
+LEAD-0325,2023-04-19,Google Ads,14.89,False
+LEAD-0326,2023-06-29,Orgânico,0.0,False
+LEAD-0327,2023-05-23,LinkedIn,28.07,False
+LEAD-0328,2023-11-15,LinkedIn,26.43,False
+LEAD-0329,2023-12-03,Orgânico,0.0,False
+LEAD-0330,2023-04-03,Google Ads,16.57,True
+LEAD-0331,2023-06-29,Google Ads,17.22,False
+LEAD-0332,2023-07-25,Google Ads,16.45,True
+LEAD-0333,2023-02-16,Orgânico,0.0,False
+LEAD-0334,2023-08-03,Facebook Ads,8.63,False
+LEAD-0335,2023-06-16,Orgânico,0.0,False
+LEAD-0336,2023-02-13,Orgânico,0.0,False
+LEAD-0337,2023-11-13,Google Ads,12.49,False
+LEAD-0338,2023-08-06,Facebook Ads,9.77,False
+LEAD-0339,2023-09-20,Google Ads,14.58,False
+LEAD-0340,2023-12-14,LinkedIn,25.27,False
+LEAD-0341,2023-04-23,Facebook Ads,10.4,False
+LEAD-0342,2023-06-04,Indicação,0.0,True
+LEAD-0343,2023-05-11,Google Ads,12.72,False
+LEAD-0344,2023-08-09,Google Ads,14.28,False
+LEAD-0345,2023-09-14,LinkedIn,26.68,False
+LEAD-0346,2023-07-23,Orgânico,0.0,False
+LEAD-0347,2023-01-10,Facebook Ads,8.31,False
+LEAD-0348,2023-08-08,LinkedIn,27.09,False
+LEAD-0349,2023-02-28,Facebook Ads,11.86,False
+LEAD-0350,2023-11-13,Facebook Ads,10.76,False
+LEAD-0351,2023-08-12,Orgânico,0.0,False
+LEAD-0352,2023-10-29,Facebook Ads,8.31,False
+LEAD-0353,2023-06-23,Google Ads,16.67,False
+LEAD-0354,2023-11-21,Google Ads,15.06,True
+LEAD-0355,2023-06-28,Facebook Ads,11.83,False
+LEAD-0356,2023-03-17,Google Ads,12.88,False
+LEAD-0357,2023-11-05,Google Ads,16.55,False
+LEAD-0358,2023-11-18,Facebook Ads,11.02,False
+LEAD-0359,2023-08-18,LinkedIn,28.82,False
+LEAD-0360,2023-11-16,Facebook Ads,11.88,False
+LEAD-0361,2023-08-14,Google Ads,14.65,False
+LEAD-0362,2023-05-21,LinkedIn,23.52,False
+LEAD-0363,2023-08-25,Facebook Ads,8.23,False
+LEAD-0364,2023-02-09,LinkedIn,29.77,False
+LEAD-0365,2023-11-01,Facebook Ads,9.85,False
+LEAD-0366,2023-01-22,Facebook Ads,11.24,False
+LEAD-0367,2023-06-14,LinkedIn,25.01,True
+LEAD-0368,2023-08-19,Google Ads,17.39,False
+LEAD-0369,2023-02-13,Facebook Ads,8.69,False
+LEAD-0370,2023-08-13,Indicação,0.0,False
+LEAD-0371,2023-11-09,Google Ads,14.24,False
+LEAD-0372,2023-07-29,Orgânico,0.0,False
+LEAD-0373,2023-01-27,Orgânico,0.0,False
+LEAD-0374,2023-02-03,Facebook Ads,10.23,False
+LEAD-0375,2023-05-10,Orgânico,0.0,False
+LEAD-0376,2023-11-05,Orgânico,0.0,False
+LEAD-0377,2023-10-26,LinkedIn,29.17,False
+LEAD-0378,2023-12-02,LinkedIn,23.92,False
+LEAD-0379,2023-02-13,Facebook Ads,9.51,False
+LEAD-0380,2023-03-07,LinkedIn,28.29,False
+LEAD-0381,2023-12-17,Indicação,0.0,False
+LEAD-0382,2023-12-10,Facebook Ads,9.45,False
+LEAD-0383,2023-04-03,Indicação,0.0,False
+LEAD-0384,2023-09-06,Google Ads,18.0,False
+LEAD-0385,2023-06-01,Orgânico,0.0,False
+LEAD-0386,2023-10-04,Orgânico,0.0,True
+LEAD-0387,2023-01-20,LinkedIn,28.76,False
+LEAD-0388,2023-11-02,Facebook Ads,8.65,False
+LEAD-0389,2023-11-16,Orgânico,0.0,False
+LEAD-0390,2023-08-13,Google Ads,14.19,False
+LEAD-0391,2023-08-16,LinkedIn,27.52,False
+LEAD-0392,2023-04-30,Facebook Ads,9.24,False
+LEAD-0393,2023-08-29,Indicação,0.0,False
+LEAD-0394,2023-12-14,Indicação,0.0,True
+LEAD-0395,2023-08-25,Orgânico,0.0,True
+LEAD-0396,2023-09-15,Facebook Ads,11.87,False
+LEAD-0397,2023-11-06,Google Ads,13.5,False
+LEAD-0398,2023-07-10,LinkedIn,21.03,False
+LEAD-0399,2023-03-05,Google Ads,16.58,False
+LEAD-0400,2023-09-20,Google Ads,14.62,True
+LEAD-0401,2023-04-24,Orgânico,0.0,True
+LEAD-0402,2023-01-14,Facebook Ads,9.59,False
+LEAD-0403,2023-07-17,Indicação,0.0,False
+LEAD-0404,2023-01-15,Facebook Ads,8.4,False
+LEAD-0405,2023-06-21,Orgânico,0.0,False
+LEAD-0406,2023-05-27,Indicação,0.0,False
+LEAD-0407,2023-03-13,Orgânico,0.0,False
+LEAD-0408,2023-11-12,Google Ads,12.48,False
+LEAD-0409,2023-03-18,Facebook Ads,10.91,False
+LEAD-0410,2023-02-26,Orgânico,0.0,False
+LEAD-0411,2023-03-04,Google Ads,14.52,False
+LEAD-0412,2023-08-23,Google Ads,17.02,False
+LEAD-0413,2023-10-02,Google Ads,15.09,False
+LEAD-0414,2023-03-15,Google Ads,12.01,False
+LEAD-0415,2023-10-20,Facebook Ads,10.66,False
+LEAD-0416,2023-07-04,Google Ads,15.16,False
+LEAD-0417,2023-09-17,LinkedIn,23.9,False
+LEAD-0418,2023-11-22,Facebook Ads,9.49,False
+LEAD-0419,2023-07-02,Orgânico,0.0,False
+LEAD-0420,2023-12-03,LinkedIn,27.72,False
+LEAD-0421,2023-06-20,Google Ads,14.11,False
+LEAD-0422,2023-11-26,Google Ads,16.67,False
+LEAD-0423,2023-12-23,Facebook Ads,8.73,False
+LEAD-0424,2023-08-23,Google Ads,13.21,False
+LEAD-0425,2023-01-22,Facebook Ads,9.24,False
+LEAD-0426,2023-10-06,Facebook Ads,8.15,False
+LEAD-0427,2023-05-27,Facebook Ads,11.12,False
+LEAD-0428,2023-06-19,Google Ads,16.8,False
+LEAD-0429,2023-07-24,Orgânico,0.0,True
+LEAD-0430,2023-07-17,Facebook Ads,8.75,False
+LEAD-0431,2023-07-08,Indicação,0.0,False
+LEAD-0432,2023-02-12,Orgânico,0.0,False
+LEAD-0433,2023-11-05,Indicação,0.0,False
+LEAD-0434,2023-05-31,Facebook Ads,8.32,False
+LEAD-0435,2023-06-06,Facebook Ads,10.87,False
+LEAD-0436,2023-08-16,Facebook Ads,8.17,False
+LEAD-0437,2023-06-30,LinkedIn,24.35,False
+LEAD-0438,2023-01-30,Google Ads,15.83,False
+LEAD-0439,2023-12-14,Google Ads,12.19,False
+LEAD-0440,2023-12-14,Orgânico,0.0,False
+LEAD-0441,2023-02-04,Google Ads,15.87,False
+LEAD-0442,2023-10-18,Google Ads,12.92,False
+LEAD-0443,2023-07-09,Facebook Ads,11.05,False
+LEAD-0444,2023-09-29,Facebook Ads,9.26,False
+LEAD-0445,2023-02-28,Google Ads,13.12,False
+LEAD-0446,2023-10-15,Google Ads,16.65,False
+LEAD-0447,2023-04-20,Indicação,0.0,False
+LEAD-0448,2023-09-09,Google Ads,12.81,False
+LEAD-0449,2023-03-30,Orgânico,0.0,False
+LEAD-0450,2023-02-14,Orgânico,0.0,True
+LEAD-0451,2023-06-13,LinkedIn,27.1,False
+LEAD-0452,2023-05-29,Orgânico,0.0,True
+LEAD-0453,2023-12-31,Orgânico,0.0,True
+LEAD-0454,2023-03-31,Orgânico,0.0,False
+LEAD-0455,2023-03-04,Indicação,0.0,True
+LEAD-0456,2023-05-02,Orgânico,0.0,False
+LEAD-0457,2023-10-11,LinkedIn,24.67,True
+LEAD-0458,2023-03-08,LinkedIn,20.86,False
+LEAD-0459,2023-09-03,Facebook Ads,11.08,False
+LEAD-0460,2023-02-07,Google Ads,13.9,False
+LEAD-0461,2023-08-27,LinkedIn,23.45,False
+LEAD-0462,2023-10-10,LinkedIn,21.82,True
+LEAD-0463,2023-08-10,Facebook Ads,11.47,False
+LEAD-0464,2023-09-23,Google Ads,12.99,False
+LEAD-0465,2023-12-30,Google Ads,17.68,False
+LEAD-0466,2023-05-26,Orgânico,0.0,False
+LEAD-0467,2023-11-22,Indicação,0.0,False
+LEAD-0468,2023-11-17,Facebook Ads,10.13,False
+LEAD-0469,2023-03-28,LinkedIn,25.81,False
+LEAD-0470,2023-11-16,Orgânico,0.0,False
+LEAD-0471,2023-10-16,Google Ads,17.18,False
+LEAD-0472,2023-11-25,Orgânico,0.0,False
+LEAD-0473,2023-04-18,Orgânico,0.0,False
+LEAD-0474,2023-11-24,Google Ads,17.33,False
+LEAD-0475,2023-11-25,Indicação,0.0,False
+LEAD-0476,2023-12-17,Facebook Ads,9.81,False
+LEAD-0477,2023-03-22,Facebook Ads,9.94,False
+LEAD-0478,2023-11-07,Google Ads,17.17,False
+LEAD-0479,2023-06-26,Indicação,0.0,False
+LEAD-0480,2023-07-09,Facebook Ads,8.42,False
+LEAD-0481,2023-03-04,Google Ads,13.49,False
+LEAD-0482,2023-05-29,Indicação,0.0,True
+LEAD-0483,2023-08-03,Google Ads,17.19,False
+LEAD-0484,2023-06-17,Indicação,0.0,True
+LEAD-0485,2023-04-08,Orgânico,0.0,False
+LEAD-0486,2023-09-21,Facebook Ads,11.52,False
+LEAD-0487,2023-02-16,Indicação,0.0,False
+LEAD-0488,2023-05-04,Google Ads,14.12,False
+LEAD-0489,2023-09-11,LinkedIn,28.43,False
+LEAD-0490,2023-05-27,Facebook Ads,11.39,False
+LEAD-0491,2023-05-16,Orgânico,0.0,True
+LEAD-0492,2023-07-07,Google Ads,12.31,False
+LEAD-0493,2023-07-05,LinkedIn,20.74,False
+LEAD-0494,2023-10-09,Google Ads,17.93,False
+LEAD-0495,2023-03-02,Google Ads,12.58,False
+LEAD-0496,2023-06-23,LinkedIn,23.66,False
+LEAD-0497,2023-11-05,Facebook Ads,10.0,False
+LEAD-0498,2023-03-12,Orgânico,0.0,True
+LEAD-0499,2023-09-23,Facebook Ads,10.43,False
+LEAD-0500,2023-06-17,Indicação,0.0,False
+LEAD-0501,2023-07-21,Indicação,0.0,True
+LEAD-0502,2023-06-03,LinkedIn,25.07,False
+LEAD-0503,2023-09-08,Orgânico,0.0,False
+LEAD-0504,2023-01-09,Facebook Ads,10.7,True
+LEAD-0505,2023-10-26,Facebook Ads,11.6,False
+LEAD-0506,2023-11-19,Google Ads,14.85,True
+LEAD-0507,2023-10-24,LinkedIn,27.21,False
+LEAD-0508,2023-03-29,Facebook Ads,10.88,False
+LEAD-0509,2023-07-14,Google Ads,16.08,False
+LEAD-0510,2023-12-25,Google Ads,12.11,False
+LEAD-0511,2023-03-19,Facebook Ads,8.82,False
+LEAD-0512,2023-11-10,Indicação,0.0,True
+LEAD-0513,2023-02-01,Orgânico,0.0,False
+LEAD-0514,2023-10-15,Facebook Ads,10.65,False
+LEAD-0515,2023-06-10,Indicação,0.0,False
+LEAD-0516,2023-09-30,Facebook Ads,9.42,False
+LEAD-0517,2023-12-15,LinkedIn,26.93,False
+LEAD-0518,2023-04-09,Indicação,0.0,False
+LEAD-0519,2023-06-02,Google Ads,17.84,False
+LEAD-0520,2023-05-28,Orgânico,0.0,False
+LEAD-0521,2023-09-08,Facebook Ads,9.4,True
+LEAD-0522,2023-05-21,Google Ads,15.44,False
+LEAD-0523,2023-07-22,Orgânico,0.0,True
+LEAD-0524,2023-03-16,Google Ads,13.73,False
+LEAD-0525,2023-06-27,Indicação,0.0,False
+LEAD-0526,2023-09-03,Google Ads,16.97,False
+LEAD-0527,2023-10-15,LinkedIn,21.37,False
+LEAD-0528,2023-10-28,Google Ads,12.3,True
+LEAD-0529,2023-04-26,LinkedIn,20.52,False
+LEAD-0530,2023-08-30,Google Ads,16.62,False
+LEAD-0531,2023-10-09,Indicação,0.0,False
+LEAD-0532,2023-12-01,Indicação,0.0,True
+LEAD-0533,2023-09-02,LinkedIn,27.56,False
+LEAD-0534,2023-05-27,LinkedIn,29.08,False
+LEAD-0535,2023-10-21,Google Ads,16.43,False
+LEAD-0536,2023-01-20,Indicação,0.0,False
+LEAD-0537,2023-04-01,Indicação,0.0,False
+LEAD-0538,2023-07-23,Orgânico,0.0,False
+LEAD-0539,2023-05-29,Orgânico,0.0,False
+LEAD-0540,2023-10-18,LinkedIn,29.28,False
+LEAD-0541,2023-08-21,Indicação,0.0,False
+LEAD-0542,2023-09-10,Orgânico,0.0,False
+LEAD-0543,2023-09-16,Facebook Ads,8.77,False
+LEAD-0544,2023-03-25,Orgânico,0.0,False
+LEAD-0545,2023-04-06,Google Ads,14.02,False
+LEAD-0546,2023-12-12,Orgânico,0.0,False
+LEAD-0547,2023-11-24,Orgânico,0.0,True
+LEAD-0548,2023-09-21,Facebook Ads,9.6,False
+LEAD-0549,2023-03-13,Facebook Ads,11.74,False
+LEAD-0550,2023-07-16,Google Ads,16.52,True
+LEAD-0551,2023-06-04,LinkedIn,25.73,False
+LEAD-0552,2023-07-04,LinkedIn,20.62,False
+LEAD-0553,2023-06-07,Google Ads,16.12,True
+LEAD-0554,2023-12-27,Orgânico,0.0,False
+LEAD-0555,2023-11-24,Indicação,0.0,False
+LEAD-0556,2023-11-11,Google Ads,17.74,False
+LEAD-0557,2023-08-21,Orgânico,0.0,False
+LEAD-0558,2023-08-01,Orgânico,0.0,True
+LEAD-0559,2023-10-03,Orgânico,0.0,True
+LEAD-0560,2023-05-07,LinkedIn,25.96,False
+LEAD-0561,2023-09-27,Facebook Ads,10.82,False
+LEAD-0562,2023-10-16,Google Ads,16.97,True
+LEAD-0563,2023-04-14,LinkedIn,21.5,False
+LEAD-0564,2023-09-24,Facebook Ads,10.72,False
+LEAD-0565,2023-09-08,Google Ads,15.06,False
+LEAD-0566,2023-08-21,Google Ads,14.49,False
+LEAD-0567,2023-10-14,Facebook Ads,11.23,False
+LEAD-0568,2023-07-22,Google Ads,12.02,False
+LEAD-0569,2023-02-07,Google Ads,14.07,False
+LEAD-0570,2023-01-31,Indicação,0.0,False
+LEAD-0571,2023-08-30,Google Ads,14.45,False
+LEAD-0572,2023-11-25,Indicação,0.0,False
+LEAD-0573,2023-08-04,Facebook Ads,11.57,False
+LEAD-0574,2023-07-13,Facebook Ads,10.73,False
+LEAD-0575,2023-10-04,Google Ads,17.16,False
+LEAD-0576,2023-10-03,Facebook Ads,8.51,True
+LEAD-0577,2023-01-02,Orgânico,0.0,True
+LEAD-0578,2023-08-26,LinkedIn,25.44,False
+LEAD-0579,2023-04-28,Google Ads,14.08,False
+LEAD-0580,2023-02-27,Google Ads,15.96,False
+LEAD-0581,2023-01-09,Google Ads,12.4,False
+LEAD-0582,2023-08-17,LinkedIn,27.03,False
+LEAD-0583,2023-01-23,Facebook Ads,8.94,False
+LEAD-0584,2023-01-29,Google Ads,17.96,False
+LEAD-0585,2023-10-22,Facebook Ads,10.39,False
+LEAD-0586,2023-06-14,Google Ads,17.26,True
+LEAD-0587,2023-09-24,Google Ads,13.8,False
+LEAD-0588,2023-10-30,Orgânico,0.0,True
+LEAD-0589,2023-11-17,LinkedIn,25.56,False
+LEAD-0590,2023-06-26,Indicação,0.0,False
+LEAD-0591,2023-09-26,Facebook Ads,9.67,False
+LEAD-0592,2023-07-12,Google Ads,15.23,False
+LEAD-0593,2023-04-26,Facebook Ads,10.83,False
+LEAD-0594,2023-01-30,LinkedIn,29.68,False
+LEAD-0595,2023-03-10,Facebook Ads,9.02,False
+LEAD-0596,2023-02-10,Indicação,0.0,True
+LEAD-0597,2023-02-17,Facebook Ads,11.32,False
+LEAD-0598,2023-07-13,LinkedIn,26.03,False
+LEAD-0599,2023-04-07,Orgânico,0.0,False
+LEAD-0600,2023-12-10,LinkedIn,24.79,False
+LEAD-0601,2023-06-20,Facebook Ads,11.64,False
+LEAD-0602,2023-04-08,Indicação,0.0,False
+LEAD-0603,2023-09-03,Indicação,0.0,False
+LEAD-0604,2023-12-27,Google Ads,17.49,False
+LEAD-0605,2023-05-25,Facebook Ads,10.13,False
+LEAD-0606,2023-05-14,Facebook Ads,11.53,False
+LEAD-0607,2023-08-29,Orgânico,0.0,False
+LEAD-0608,2023-04-15,Facebook Ads,9.66,False
+LEAD-0609,2023-04-24,Orgânico,0.0,False
+LEAD-0610,2023-10-11,Indicação,0.0,False
+LEAD-0611,2023-08-02,Google Ads,13.18,False
+LEAD-0612,2023-10-19,Orgânico,0.0,False
+LEAD-0613,2023-12-02,Indicação,0.0,False
+LEAD-0614,2023-09-08,Indicação,0.0,False
+LEAD-0615,2023-09-09,Facebook Ads,10.93,False
+LEAD-0616,2023-03-13,Orgânico,0.0,False
+LEAD-0617,2023-10-05,Indicação,0.0,True
+LEAD-0618,2023-09-26,Google Ads,17.08,True
+LEAD-0619,2023-12-09,Google Ads,12.04,False
+LEAD-0620,2023-11-19,Google Ads,16.24,False
+LEAD-0621,2023-09-16,Facebook Ads,8.24,False
+LEAD-0622,2023-11-12,Indicação,0.0,False
+LEAD-0623,2023-01-09,Google Ads,15.31,False
+LEAD-0624,2023-09-29,Orgânico,0.0,False
+LEAD-0625,2023-05-27,Google Ads,16.88,False
+LEAD-0626,2023-04-02,Google Ads,12.58,False
+LEAD-0627,2023-04-09,LinkedIn,22.52,False
+LEAD-0628,2023-07-23,Google Ads,17.76,False
+LEAD-0629,2023-05-05,Indicação,0.0,False
+LEAD-0630,2023-12-17,Orgânico,0.0,False
+LEAD-0631,2023-11-29,Orgânico,0.0,False
+LEAD-0632,2023-07-14,Facebook Ads,9.9,False
+LEAD-0633,2023-12-26,Google Ads,15.0,False
+LEAD-0634,2023-06-19,LinkedIn,28.58,False
+LEAD-0635,2023-09-28,Indicação,0.0,False
+LEAD-0636,2023-12-21,Orgânico,0.0,False
+LEAD-0637,2023-01-24,Indicação,0.0,False
+LEAD-0638,2023-05-24,Orgânico,0.0,False
+LEAD-0639,2023-01-17,Google Ads,17.1,False
+LEAD-0640,2023-04-17,LinkedIn,27.52,False
+LEAD-0641,2023-07-23,Indicação,0.0,False
+LEAD-0642,2023-10-16,Google Ads,17.01,False
+LEAD-0643,2023-10-04,Facebook Ads,11.02,False
+LEAD-0644,2023-12-19,Orgânico,0.0,False
+LEAD-0645,2023-06-27,Google Ads,14.62,False
+LEAD-0646,2023-06-24,LinkedIn,26.14,False
+LEAD-0647,2023-06-17,Google Ads,13.64,True
+LEAD-0648,2023-09-09,Google Ads,15.32,False
+LEAD-0649,2023-04-06,LinkedIn,26.61,False
+LEAD-0650,2023-11-13,Google Ads,13.48,False
+LEAD-0651,2023-05-18,Google Ads,16.27,False
+LEAD-0652,2023-07-19,Facebook Ads,8.43,False
+LEAD-0653,2023-06-07,Facebook Ads,11.05,False
+LEAD-0654,2023-02-14,Google Ads,14.69,False
+LEAD-0655,2023-07-28,Google Ads,12.54,False
+LEAD-0656,2023-11-02,LinkedIn,23.24,False
+LEAD-0657,2023-05-30,Facebook Ads,11.12,False
+LEAD-0658,2023-10-14,Indicação,0.0,True
+LEAD-0659,2023-10-20,Facebook Ads,10.74,False
+LEAD-0660,2023-05-18,Facebook Ads,9.97,False
+LEAD-0661,2023-08-11,Google Ads,13.8,False
+LEAD-0662,2023-07-04,Google Ads,13.48,False
+LEAD-0663,2023-11-01,LinkedIn,24.58,False
+LEAD-0664,2023-01-04,Indicação,0.0,False
+LEAD-0665,2023-11-14,Facebook Ads,11.45,False
+LEAD-0666,2023-08-09,Orgânico,0.0,True
+LEAD-0667,2023-11-01,Google Ads,13.92,True
+LEAD-0668,2023-04-13,Facebook Ads,8.71,False
+LEAD-0669,2023-06-13,Google Ads,16.17,False
+LEAD-0670,2023-10-22,Orgânico,0.0,False
+LEAD-0671,2023-05-24,Orgânico,0.0,False
+LEAD-0672,2023-02-28,Indicação,0.0,False
+LEAD-0673,2023-10-07,Google Ads,16.61,False
+LEAD-0674,2023-08-25,Indicação,0.0,False
+LEAD-0675,2023-05-30,Orgânico,0.0,False
+LEAD-0676,2023-07-29,LinkedIn,21.39,False
+LEAD-0677,2023-05-10,LinkedIn,27.15,False
+LEAD-0678,2023-02-07,Facebook Ads,10.39,False
+LEAD-0679,2023-10-01,Facebook Ads,11.68,False
+LEAD-0680,2023-10-06,Google Ads,17.81,False
+LEAD-0681,2023-10-02,LinkedIn,29.14,False
+LEAD-0682,2023-05-08,LinkedIn,23.55,False
+LEAD-0683,2023-01-23,LinkedIn,26.45,False
+LEAD-0684,2023-06-19,Indicação,0.0,False
+LEAD-0685,2023-01-06,Google Ads,13.33,False
+LEAD-0686,2023-10-13,LinkedIn,25.75,False
+LEAD-0687,2023-07-20,Facebook Ads,10.72,False
+LEAD-0688,2023-03-19,Facebook Ads,8.1,False
+LEAD-0689,2023-08-01,Indicação,0.0,False
+LEAD-0690,2023-03-14,Facebook Ads,9.37,False
+LEAD-0691,2023-09-24,Facebook Ads,9.9,False
+LEAD-0692,2023-12-23,Facebook Ads,8.27,False
+LEAD-0693,2023-12-30,Google Ads,17.1,False
+LEAD-0694,2023-12-13,Orgânico,0.0,True
+LEAD-0695,2023-05-05,Facebook Ads,10.21,False
+LEAD-0696,2023-08-07,Indicação,0.0,False
+LEAD-0697,2023-07-27,LinkedIn,21.86,False
+LEAD-0698,2023-07-22,Google Ads,15.68,False
+LEAD-0699,2023-10-31,Facebook Ads,8.02,False
+LEAD-0700,2023-05-23,Orgânico,0.0,True
+LEAD-0701,2023-02-02,LinkedIn,28.0,False
+LEAD-0702,2023-07-07,Facebook Ads,9.83,False
+LEAD-0703,2023-09-08,Facebook Ads,10.56,False
+LEAD-0704,2023-11-09,Facebook Ads,8.46,False
+LEAD-0705,2023-08-23,LinkedIn,28.14,False
+LEAD-0706,2023-06-02,Indicação,0.0,False
+LEAD-0707,2023-12-11,Google Ads,12.71,False
+LEAD-0708,2023-04-04,Facebook Ads,8.57,False
+LEAD-0709,2023-11-02,Google Ads,14.3,False
+LEAD-0710,2023-11-22,Facebook Ads,11.68,True
+LEAD-0711,2023-03-30,LinkedIn,24.9,False
+LEAD-0712,2023-06-11,Orgânico,0.0,False
+LEAD-0713,2023-07-03,Indicação,0.0,False
+LEAD-0714,2023-04-10,Orgânico,0.0,True
+LEAD-0715,2023-09-16,LinkedIn,24.09,False
+LEAD-0716,2023-12-30,Orgânico,0.0,False
+LEAD-0717,2023-02-12,LinkedIn,27.96,False
+LEAD-0718,2023-01-17,Google Ads,15.23,False
+LEAD-0719,2023-08-23,LinkedIn,27.73,False
+LEAD-0720,2023-09-19,Google Ads,12.69,False
+LEAD-0721,2023-07-07,Facebook Ads,11.03,False
+LEAD-0722,2023-08-14,Facebook Ads,11.96,False
+LEAD-0723,2023-12-01,Orgânico,0.0,False
+LEAD-0724,2023-01-17,Facebook Ads,9.39,False
+LEAD-0725,2023-08-13,Orgânico,0.0,False
+LEAD-0726,2023-05-02,Google Ads,16.43,False
+LEAD-0727,2023-12-30,LinkedIn,24.28,False
+LEAD-0728,2023-04-16,Orgânico,0.0,True
+LEAD-0729,2023-10-19,Facebook Ads,9.12,False
+LEAD-0730,2023-06-15,Indicação,0.0,False
+LEAD-0731,2023-10-21,Google Ads,17.15,True
+LEAD-0732,2023-12-14,Orgânico,0.0,False
+LEAD-0733,2023-07-30,Indicação,0.0,True
+LEAD-0734,2023-12-02,Google Ads,17.2,False
+LEAD-0735,2023-12-31,Facebook Ads,8.99,False
+LEAD-0736,2023-07-21,Facebook Ads,10.31,False
+LEAD-0737,2023-08-01,Facebook Ads,8.3,False
+LEAD-0738,2023-02-17,Facebook Ads,11.0,False
+LEAD-0739,2023-07-08,Facebook Ads,9.95,False
+LEAD-0740,2023-02-17,Orgânico,0.0,False
+LEAD-0741,2023-12-07,LinkedIn,28.5,False
+LEAD-0742,2023-07-23,Google Ads,14.58,False
+LEAD-0743,2023-05-18,Facebook Ads,9.13,False
+LEAD-0744,2023-03-08,LinkedIn,24.85,False
+LEAD-0745,2023-12-16,Orgânico,0.0,False
+LEAD-0746,2023-11-17,Orgânico,0.0,False
+LEAD-0747,2023-03-05,Indicação,0.0,False
+LEAD-0748,2023-08-22,Google Ads,17.75,False
+LEAD-0749,2023-12-19,Indicação,0.0,True
+LEAD-0750,2023-06-04,Google Ads,17.6,False
+LEAD-0751,2023-12-02,Facebook Ads,8.33,False
+LEAD-0752,2023-11-29,Google Ads,14.38,False
+LEAD-0753,2023-12-25,Orgânico,0.0,False
+LEAD-0754,2023-02-16,Orgânico,0.0,False
+LEAD-0755,2023-09-02,Google Ads,15.56,False
+LEAD-0756,2023-08-16,Google Ads,16.17,False
+LEAD-0757,2023-08-05,LinkedIn,24.78,False
+LEAD-0758,2023-02-15,Orgânico,0.0,False
+LEAD-0759,2023-06-10,Facebook Ads,9.2,False
+LEAD-0760,2023-03-10,LinkedIn,26.77,False
+LEAD-0761,2023-10-16,Google Ads,15.9,False
+LEAD-0762,2023-04-20,LinkedIn,21.51,False
+LEAD-0763,2023-12-18,Facebook Ads,8.87,False
+LEAD-0764,2023-03-13,Orgânico,0.0,False
+LEAD-0765,2023-07-16,Facebook Ads,9.72,False
+LEAD-0766,2023-05-07,Google Ads,12.51,False
+LEAD-0767,2023-11-04,Orgânico,0.0,False
+LEAD-0768,2023-12-20,Google Ads,17.08,False
+LEAD-0769,2023-04-16,Facebook Ads,10.04,False
+LEAD-0770,2023-06-01,LinkedIn,27.84,False
+LEAD-0771,2023-05-03,Facebook Ads,8.45,False
+LEAD-0772,2023-11-01,Google Ads,17.33,False
+LEAD-0773,2023-07-04,Indicação,0.0,False
+LEAD-0774,2023-10-19,Facebook Ads,10.19,False
+LEAD-0775,2023-08-30,Indicação,0.0,True
+LEAD-0776,2023-01-09,LinkedIn,20.14,False
+LEAD-0777,2023-01-31,Indicação,0.0,False
+LEAD-0778,2023-05-27,LinkedIn,25.01,False
+LEAD-0779,2023-12-26,Facebook Ads,10.56,False
+LEAD-0780,2023-03-20,Google Ads,13.86,False
+LEAD-0781,2023-04-15,Indicação,0.0,False
+LEAD-0782,2023-06-17,Facebook Ads,10.54,False
+LEAD-0783,2023-12-15,LinkedIn,23.1,False
+LEAD-0784,2023-05-03,Google Ads,12.52,False
+LEAD-0785,2023-08-21,LinkedIn,20.55,False
+LEAD-0786,2023-12-03,Orgânico,0.0,False
+LEAD-0787,2023-12-29,Google Ads,12.07,False
+LEAD-0788,2023-06-27,Facebook Ads,11.13,False
+LEAD-0789,2023-03-27,Facebook Ads,11.0,False
+LEAD-0790,2023-03-02,Orgânico,0.0,False
+LEAD-0791,2023-08-08,Google Ads,12.38,False
+LEAD-0792,2023-10-23,LinkedIn,24.96,False
+LEAD-0793,2023-01-29,Facebook Ads,10.27,False
+LEAD-0794,2023-05-11,Orgânico,0.0,True
+LEAD-0795,2023-12-12,Orgânico,0.0,False
+LEAD-0796,2023-09-18,Google Ads,17.15,False
+LEAD-0797,2023-01-24,Facebook Ads,9.53,False
+LEAD-0798,2023-01-19,LinkedIn,29.14,False
+LEAD-0799,2023-08-03,Google Ads,13.49,True
+LEAD-0800,2023-06-13,Google Ads,12.47,False
+LEAD-0801,2023-09-15,LinkedIn,20.53,False
+LEAD-0802,2023-09-22,Indicação,0.0,True
+LEAD-0803,2023-02-05,Orgânico,0.0,True
+LEAD-0804,2023-06-09,Facebook Ads,10.21,False
+LEAD-0805,2023-04-13,Google Ads,16.71,False
+LEAD-0806,2023-05-05,Facebook Ads,10.37,False
+LEAD-0807,2023-04-11,Orgânico,0.0,False
+LEAD-0808,2023-05-06,Google Ads,17.59,False
+LEAD-0809,2023-10-05,Facebook Ads,11.36,False
+LEAD-0810,2023-06-21,Google Ads,15.94,False
+LEAD-0811,2023-06-07,Google Ads,15.18,False
+LEAD-0812,2023-09-09,Indicação,0.0,True
+LEAD-0813,2023-03-14,Orgânico,0.0,False
+LEAD-0814,2023-04-29,Orgânico,0.0,False
+LEAD-0815,2023-12-25,Orgânico,0.0,False
+LEAD-0816,2023-02-13,LinkedIn,25.05,False
+LEAD-0817,2023-07-21,Google Ads,15.41,False
+LEAD-0818,2023-03-08,Google Ads,13.57,False
+LEAD-0819,2023-07-21,Orgânico,0.0,True
+LEAD-0820,2023-06-12,Facebook Ads,8.93,True
+LEAD-0821,2023-03-11,Orgânico,0.0,False
+LEAD-0822,2023-03-21,Google Ads,14.7,False
+LEAD-0823,2023-03-03,Facebook Ads,11.86,False
+LEAD-0824,2023-06-07,Facebook Ads,11.41,False
+LEAD-0825,2023-12-18,Facebook Ads,10.82,False
+LEAD-0826,2023-04-21,Orgânico,0.0,False
+LEAD-0827,2023-02-16,Orgânico,0.0,True
+LEAD-0828,2023-07-22,Facebook Ads,10.71,False
+LEAD-0829,2023-03-31,Google Ads,14.43,False
+LEAD-0830,2023-10-09,Google Ads,14.77,False
+LEAD-0831,2023-03-13,Google Ads,12.37,False
+LEAD-0832,2023-04-24,Google Ads,16.94,False
+LEAD-0833,2023-11-19,Indicação,0.0,False
+LEAD-0834,2023-10-28,Google Ads,16.88,False
+LEAD-0835,2023-02-03,Google Ads,15.88,False
+LEAD-0836,2023-02-17,Indicação,0.0,True
+LEAD-0837,2023-06-19,Google Ads,17.65,False
+LEAD-0838,2023-10-21,Facebook Ads,10.9,False
+LEAD-0839,2023-07-15,LinkedIn,21.73,False
+LEAD-0840,2023-04-06,Google Ads,14.68,False
+LEAD-0841,2023-11-11,LinkedIn,22.46,False
+LEAD-0842,2023-07-30,Orgânico,0.0,False
+LEAD-0843,2023-02-14,Google Ads,12.82,False
+LEAD-0844,2023-09-27,Google Ads,17.96,False
+LEAD-0845,2023-01-10,Indicação,0.0,True
+LEAD-0846,2023-07-03,Facebook Ads,11.13,False
+LEAD-0847,2023-10-17,Facebook Ads,9.55,False
+LEAD-0848,2023-06-13,LinkedIn,20.29,False
+LEAD-0849,2023-05-24,Google Ads,17.95,False
+LEAD-0850,2023-10-27,Indicação,0.0,True
+LEAD-0851,2023-02-21,Google Ads,13.45,False
+LEAD-0852,2023-01-29,Orgânico,0.0,True
+LEAD-0853,2023-10-22,Orgânico,0.0,True
+LEAD-0854,2023-07-01,Indicação,0.0,True
+LEAD-0855,2023-03-30,Google Ads,15.56,False
+LEAD-0856,2023-12-24,Facebook Ads,10.37,False
+LEAD-0857,2023-06-30,Indicação,0.0,False
+LEAD-0858,2023-10-16,Indicação,0.0,True
+LEAD-0859,2023-09-10,Facebook Ads,8.7,False
+LEAD-0860,2023-01-29,Google Ads,13.31,False
+LEAD-0861,2023-01-01,Facebook Ads,10.46,False
+LEAD-0862,2023-06-24,Orgânico,0.0,True
+LEAD-0863,2023-06-15,Google Ads,12.89,False
+LEAD-0864,2023-03-14,Orgânico,0.0,True
+LEAD-0865,2023-07-06,Indicação,0.0,False
+LEAD-0866,2023-12-06,Facebook Ads,8.4,False
+LEAD-0867,2023-03-11,Indicação,0.0,True
+LEAD-0868,2023-08-12,Orgânico,0.0,True
+LEAD-0869,2023-11-29,Facebook Ads,10.83,False
+LEAD-0870,2023-11-11,Orgânico,0.0,False
+LEAD-0871,2023-10-29,Orgânico,0.0,False
+LEAD-0872,2023-12-19,Google Ads,13.07,False
+LEAD-0873,2023-12-26,Indicação,0.0,False
+LEAD-0874,2023-10-18,Google Ads,15.61,True
+LEAD-0875,2023-11-10,Google Ads,15.39,True
+LEAD-0876,2023-03-14,Facebook Ads,8.31,False
+LEAD-0877,2023-06-13,Google Ads,17.31,False
+LEAD-0878,2023-12-29,LinkedIn,27.29,False
+LEAD-0879,2023-01-06,Google Ads,13.5,False
+LEAD-0880,2023-05-12,Orgânico,0.0,True
+LEAD-0881,2023-01-25,Facebook Ads,10.93,True
+LEAD-0882,2023-07-31,Facebook Ads,9.51,False
+LEAD-0883,2023-02-21,Orgânico,0.0,True
+LEAD-0884,2023-10-23,LinkedIn,26.87,False
+LEAD-0885,2023-02-07,Orgânico,0.0,False
+LEAD-0886,2023-01-11,Facebook Ads,11.81,False
+LEAD-0887,2023-03-29,Orgânico,0.0,False
+LEAD-0888,2023-02-08,Facebook Ads,11.59,False
+LEAD-0889,2023-11-01,Indicação,0.0,True
+LEAD-0890,2023-12-27,Google Ads,17.65,False
+LEAD-0891,2023-08-11,Google Ads,12.61,False
+LEAD-0892,2023-04-08,Facebook Ads,10.22,True
+LEAD-0893,2023-10-04,Google Ads,13.69,False
+LEAD-0894,2023-01-26,Facebook Ads,10.2,False
+LEAD-0895,2023-01-28,Facebook Ads,9.71,False
+LEAD-0896,2023-12-05,LinkedIn,24.8,False
+LEAD-0897,2023-04-16,Google Ads,13.75,False
+LEAD-0898,2023-03-01,Facebook Ads,9.59,False
+LEAD-0899,2023-12-05,Google Ads,15.85,False
+LEAD-0900,2023-07-09,Orgânico,0.0,False
+LEAD-0901,2023-08-17,Google Ads,14.64,False
+LEAD-0902,2023-05-18,LinkedIn,21.51,False
+LEAD-0903,2023-02-19,Google Ads,14.06,False
+LEAD-0904,2023-10-29,Google Ads,12.37,False
+LEAD-0905,2023-09-25,Facebook Ads,10.14,False
+LEAD-0906,2023-09-01,LinkedIn,22.36,False
+LEAD-0907,2023-07-22,Indicação,0.0,True
+LEAD-0908,2023-09-15,LinkedIn,25.17,False
+LEAD-0909,2023-11-14,Google Ads,17.7,False
+LEAD-0910,2023-03-27,Indicação,0.0,True
+LEAD-0911,2023-03-06,Google Ads,12.47,False
+LEAD-0912,2023-04-14,Indicação,0.0,False
+LEAD-0913,2023-11-01,Google Ads,17.46,True
+LEAD-0914,2023-02-04,Google Ads,15.34,False
+LEAD-0915,2023-05-22,Facebook Ads,11.67,False
+LEAD-0916,2023-12-25,LinkedIn,25.23,False
+LEAD-0917,2023-08-01,Google Ads,15.4,False
+LEAD-0918,2023-02-21,Indicação,0.0,False
+LEAD-0919,2023-02-21,Orgânico,0.0,True
+LEAD-0920,2023-06-26,Orgânico,0.0,False
+LEAD-0921,2023-12-02,Facebook Ads,10.44,False
+LEAD-0922,2023-05-22,Facebook Ads,10.47,False
+LEAD-0923,2023-07-25,Google Ads,17.34,False
+LEAD-0924,2023-05-02,Google Ads,14.85,False
+LEAD-0925,2023-07-10,Google Ads,16.9,False
+LEAD-0926,2023-05-24,Orgânico,0.0,True
+LEAD-0927,2023-12-17,Google Ads,17.21,False
+LEAD-0928,2023-08-15,Orgânico,0.0,False
+LEAD-0929,2023-08-02,LinkedIn,20.89,False
+LEAD-0930,2023-07-28,Orgânico,0.0,True
+LEAD-0931,2023-07-11,Orgânico,0.0,False
+LEAD-0932,2023-03-23,Google Ads,16.26,False
+LEAD-0933,2023-09-26,Orgânico,0.0,False
+LEAD-0934,2023-04-09,Orgânico,0.0,False
+LEAD-0935,2023-01-30,Google Ads,14.74,True
+LEAD-0936,2023-12-27,Google Ads,14.21,False
+LEAD-0937,2023-07-23,LinkedIn,21.24,False
+LEAD-0938,2023-07-10,Facebook Ads,9.78,True
+LEAD-0939,2023-08-31,LinkedIn,23.5,False
+LEAD-0940,2023-05-13,Orgânico,0.0,False
+LEAD-0941,2023-05-26,Google Ads,12.3,False
+LEAD-0942,2023-04-20,Orgânico,0.0,False
+LEAD-0943,2023-12-13,Google Ads,15.91,False
+LEAD-0944,2023-12-16,Google Ads,17.47,False
+LEAD-0945,2023-11-04,Orgânico,0.0,False
+LEAD-0946,2023-11-08,Orgânico,0.0,False
+LEAD-0947,2023-12-30,LinkedIn,24.24,False
+LEAD-0948,2023-06-28,Facebook Ads,8.87,False
+LEAD-0949,2023-09-24,Orgânico,0.0,False
+LEAD-0950,2023-02-22,Google Ads,18.0,True
+LEAD-0951,2023-07-11,LinkedIn,25.94,False
+LEAD-0952,2023-12-17,Google Ads,12.38,True
+LEAD-0953,2023-11-24,Facebook Ads,9.11,False
+LEAD-0954,2023-11-30,Google Ads,12.9,False
+LEAD-0955,2023-01-30,Orgânico,0.0,True
+LEAD-0956,2023-11-04,Facebook Ads,9.28,False
+LEAD-0957,2023-01-14,LinkedIn,29.97,False
+LEAD-0958,2023-08-03,Facebook Ads,10.95,False
+LEAD-0959,2023-10-20,Orgânico,0.0,False
+LEAD-0960,2023-04-24,LinkedIn,26.38,False
+LEAD-0961,2023-12-10,Facebook Ads,9.2,False
+LEAD-0962,2023-12-03,Orgânico,0.0,False
+LEAD-0963,2023-02-19,Facebook Ads,10.96,False
+LEAD-0964,2023-10-14,Orgânico,0.0,False
+LEAD-0965,2023-12-15,Orgânico,0.0,False
+LEAD-0966,2023-04-24,Facebook Ads,10.98,False
+LEAD-0967,2023-06-19,Facebook Ads,10.34,False
+LEAD-0968,2023-03-02,Facebook Ads,11.47,False
+LEAD-0969,2023-11-14,Google Ads,17.34,False
+LEAD-0970,2023-12-15,Facebook Ads,9.19,False
+LEAD-0971,2023-03-19,Google Ads,13.2,False
+LEAD-0972,2023-10-19,Orgânico,0.0,True
+LEAD-0973,2023-03-15,Facebook Ads,10.86,False
+LEAD-0974,2023-09-07,Facebook Ads,11.95,False
+LEAD-0975,2023-01-30,Google Ads,13.64,False
+LEAD-0976,2023-03-28,LinkedIn,21.58,False
+LEAD-0977,2023-02-15,Google Ads,14.6,False
+LEAD-0978,2023-08-08,Indicação,0.0,False
+LEAD-0979,2023-01-20,Facebook Ads,10.92,True
+LEAD-0980,2023-06-14,Orgânico,0.0,False
+LEAD-0981,2023-01-10,LinkedIn,26.27,False
+LEAD-0982,2023-12-22,Orgânico,0.0,False
+LEAD-0983,2023-02-22,Facebook Ads,10.35,False
+LEAD-0984,2023-01-24,Google Ads,13.74,False
+LEAD-0985,2023-11-02,Facebook Ads,9.73,False
+LEAD-0986,2023-03-10,Facebook Ads,11.61,False
+LEAD-0987,2023-04-07,Google Ads,17.44,False
+LEAD-0988,2023-01-10,Google Ads,16.36,False
+LEAD-0989,2023-01-12,LinkedIn,21.69,False
+LEAD-0990,2023-11-30,Orgânico,0.0,False
+LEAD-0991,2023-11-24,Google Ads,15.21,False
+LEAD-0992,2023-01-25,LinkedIn,26.54,False
+LEAD-0993,2023-12-20,Google Ads,14.67,False
+LEAD-0994,2023-05-10,Facebook Ads,8.61,False
+LEAD-0995,2023-11-19,Google Ads,14.53,False
+LEAD-0996,2023-09-24,Google Ads,15.63,False
+LEAD-0997,2023-02-23,Facebook Ads,10.47,False
+LEAD-0998,2023-02-24,Facebook Ads,10.44,False
+LEAD-0999,2023-09-25,Indicação,0.0,False
+LEAD-1000,2023-07-29,Google Ads,12.24,False
+LEAD-1001,2023-04-17,LinkedIn,24.81,False
+LEAD-1002,2023-01-07,LinkedIn,29.07,False
+LEAD-1003,2023-12-09,Facebook Ads,11.8,False
+LEAD-1004,2023-02-08,Orgânico,0.0,False
+LEAD-1005,2023-05-12,LinkedIn,24.57,True
+LEAD-1006,2023-05-16,Facebook Ads,8.4,False
+LEAD-1007,2023-01-21,Orgânico,0.0,False
+LEAD-1008,2023-12-13,Facebook Ads,10.95,False
+LEAD-1009,2023-01-24,Google Ads,12.83,False
+LEAD-1010,2023-06-18,Facebook Ads,9.75,False
+LEAD-1011,2023-02-17,Facebook Ads,9.37,False
+LEAD-1012,2023-07-24,Indicação,0.0,False
+LEAD-1013,2023-07-17,LinkedIn,24.78,False
+LEAD-1014,2023-03-27,Google Ads,16.18,False
+LEAD-1015,2023-03-23,Google Ads,17.47,False
+LEAD-1016,2023-10-19,LinkedIn,21.81,False
+LEAD-1017,2023-07-03,LinkedIn,28.63,False
+LEAD-1018,2023-03-08,Facebook Ads,9.95,False
+LEAD-1019,2023-08-14,Google Ads,13.57,False
+LEAD-1020,2023-12-27,Orgânico,0.0,False
+LEAD-1021,2023-10-23,Orgânico,0.0,False
+LEAD-1022,2023-12-09,Orgânico,0.0,False
+LEAD-1023,2023-12-19,Orgânico,0.0,False
+LEAD-1024,2023-12-05,Orgânico,0.0,False
+LEAD-1025,2023-12-06,LinkedIn,23.85,False
+LEAD-1026,2023-10-13,Orgânico,0.0,False
+LEAD-1027,2023-01-06,LinkedIn,21.57,False
+LEAD-1028,2023-09-11,Orgânico,0.0,False
+LEAD-1029,2023-09-09,Facebook Ads,9.32,False
+LEAD-1030,2023-09-17,Google Ads,15.86,False
+LEAD-1031,2023-05-01,Google Ads,14.67,False
+LEAD-1032,2023-02-15,Orgânico,0.0,False
+LEAD-1033,2023-03-02,Indicação,0.0,True
+LEAD-1034,2023-01-10,Google Ads,14.47,False
+LEAD-1035,2023-01-01,Orgânico,0.0,True
+LEAD-1036,2023-11-13,LinkedIn,28.9,False
+LEAD-1037,2023-12-02,LinkedIn,29.5,False
+LEAD-1038,2023-01-28,Orgânico,0.0,True
+LEAD-1039,2023-06-19,LinkedIn,26.2,False
+LEAD-1040,2023-12-03,Facebook Ads,9.81,False
+LEAD-1041,2023-12-04,Google Ads,14.05,False
+LEAD-1042,2023-05-30,Facebook Ads,9.5,False
+LEAD-1043,2023-03-26,Facebook Ads,11.29,False
+LEAD-1044,2023-07-29,Google Ads,15.67,False
+LEAD-1045,2023-07-21,Google Ads,16.95,False
+LEAD-1046,2023-06-23,Google Ads,14.49,True
+LEAD-1047,2023-12-11,LinkedIn,27.72,False
+LEAD-1048,2023-12-04,LinkedIn,25.04,True
+LEAD-1049,2023-01-03,Facebook Ads,8.19,True
+LEAD-1050,2023-10-27,Facebook Ads,10.03,True
+LEAD-1051,2023-04-01,LinkedIn,21.74,False
+LEAD-1052,2023-02-23,Facebook Ads,10.4,False
+LEAD-1053,2023-09-16,Orgânico,0.0,False
+LEAD-1054,2023-11-08,Indicação,0.0,True
+LEAD-1055,2023-05-21,Facebook Ads,9.37,False
+LEAD-1056,2023-03-10,Google Ads,15.62,False
+LEAD-1057,2023-09-20,Google Ads,16.21,False
+LEAD-1058,2023-12-31,Orgânico,0.0,False
+LEAD-1059,2023-04-22,Google Ads,15.75,False
+LEAD-1060,2023-06-26,Indicação,0.0,False
+LEAD-1061,2023-12-30,LinkedIn,29.58,False
+LEAD-1062,2023-12-22,LinkedIn,27.1,False
+LEAD-1063,2023-10-15,Facebook Ads,10.28,False
+LEAD-1064,2023-08-02,LinkedIn,28.94,False
+LEAD-1065,2023-08-05,Orgânico,0.0,False
+LEAD-1066,2023-01-13,Facebook Ads,8.21,False
+LEAD-1067,2023-05-17,Orgânico,0.0,False
+LEAD-1068,2023-05-27,LinkedIn,21.46,False
+LEAD-1069,2023-06-01,Google Ads,15.25,False
+LEAD-1070,2023-08-20,Google Ads,17.21,False
+LEAD-1071,2023-04-25,Orgânico,0.0,False
+LEAD-1072,2023-05-02,Facebook Ads,11.19,False
+LEAD-1073,2023-12-21,LinkedIn,29.26,False
+LEAD-1074,2023-12-17,Facebook Ads,10.21,False
+LEAD-1075,2023-05-09,Google Ads,17.21,False
+LEAD-1076,2023-08-15,Orgânico,0.0,True
+LEAD-1077,2023-12-27,Orgânico,0.0,False
+LEAD-1078,2023-10-29,Facebook Ads,10.41,False
+LEAD-1079,2023-04-10,Google Ads,13.06,False
+LEAD-1080,2023-04-06,Indicação,0.0,True
+LEAD-1081,2023-03-03,Facebook Ads,9.71,False
+LEAD-1082,2023-03-08,Google Ads,17.08,False
+LEAD-1083,2023-08-27,Orgânico,0.0,False
+LEAD-1084,2023-03-20,Indicação,0.0,False
+LEAD-1085,2023-11-17,LinkedIn,26.62,False
+LEAD-1086,2023-10-21,LinkedIn,20.73,False
+LEAD-1087,2023-09-27,Google Ads,13.1,False
+LEAD-1088,2023-09-16,Google Ads,15.26,False
+LEAD-1089,2023-06-28,Google Ads,13.28,False
+LEAD-1090,2023-07-04,Google Ads,17.7,False
+LEAD-1091,2023-09-01,Indicação,0.0,True
+LEAD-1092,2023-11-29,Google Ads,16.01,False
+LEAD-1093,2023-11-25,LinkedIn,26.21,True
+LEAD-1094,2023-12-16,Orgânico,0.0,False
+LEAD-1095,2023-02-28,Facebook Ads,10.16,False
+LEAD-1096,2023-09-22,Orgânico,0.0,False
+LEAD-1097,2023-09-18,Facebook Ads,8.18,False
+LEAD-1098,2023-04-09,Facebook Ads,8.33,False
+LEAD-1099,2023-10-03,Facebook Ads,10.51,False
+LEAD-1100,2023-11-19,Orgânico,0.0,True
+LEAD-1101,2023-08-06,Orgânico,0.0,False
+LEAD-1102,2023-12-26,Orgânico,0.0,True
+LEAD-1103,2023-08-11,LinkedIn,29.4,False
+LEAD-1104,2023-03-20,Google Ads,16.3,False
+LEAD-1105,2023-02-07,Google Ads,16.77,False
+LEAD-1106,2023-10-22,Orgânico,0.0,True
+LEAD-1107,2023-07-28,Facebook Ads,10.52,False
+LEAD-1108,2023-01-09,Facebook Ads,8.47,False
+LEAD-1109,2023-11-13,Google Ads,16.48,False
+LEAD-1110,2023-02-07,Facebook Ads,10.01,False
+LEAD-1111,2023-12-18,Facebook Ads,8.35,False
+LEAD-1112,2023-08-13,Facebook Ads,11.29,False
+LEAD-1113,2023-03-22,Facebook Ads,8.55,False
+LEAD-1114,2023-10-07,Google Ads,15.8,False
+LEAD-1115,2023-11-28,Facebook Ads,11.8,False
+LEAD-1116,2023-10-12,Google Ads,12.25,False
+LEAD-1117,2023-07-21,Facebook Ads,11.79,False
+LEAD-1118,2023-06-26,Google Ads,17.43,False
+LEAD-1119,2023-03-14,Google Ads,13.32,False
+LEAD-1120,2023-04-10,Google Ads,16.03,False
+LEAD-1121,2023-01-28,Orgânico,0.0,True
+LEAD-1122,2023-10-09,Facebook Ads,10.2,False
+LEAD-1123,2023-02-04,Google Ads,13.18,False
+LEAD-1124,2023-06-19,Facebook Ads,10.69,False
+LEAD-1125,2023-05-26,LinkedIn,29.0,False
+LEAD-1126,2023-08-19,Facebook Ads,10.64,False
+LEAD-1127,2023-03-20,LinkedIn,23.64,False
+LEAD-1128,2023-08-08,Google Ads,13.88,False
+LEAD-1129,2023-12-31,Orgânico,0.0,False
+LEAD-1130,2023-07-04,Google Ads,16.4,False
+LEAD-1131,2023-08-25,Facebook Ads,11.1,False
+LEAD-1132,2023-02-25,Google Ads,15.64,False
+LEAD-1133,2023-03-13,Orgânico,0.0,False
+LEAD-1134,2023-11-17,Google Ads,12.45,False
+LEAD-1135,2023-09-17,LinkedIn,28.13,False
+LEAD-1136,2023-10-30,Google Ads,12.22,False
+LEAD-1137,2023-10-04,Facebook Ads,11.1,False
+LEAD-1138,2023-04-25,Orgânico,0.0,False
+LEAD-1139,2023-05-29,Google Ads,15.01,False
+LEAD-1140,2023-07-06,Facebook Ads,10.65,False
+LEAD-1141,2023-11-11,LinkedIn,27.57,False
+LEAD-1142,2023-03-23,Google Ads,17.69,False
+LEAD-1143,2023-03-16,Orgânico,0.0,False
+LEAD-1144,2023-07-03,Google Ads,16.57,False
+LEAD-1145,2023-05-16,Facebook Ads,8.17,False
+LEAD-1146,2023-07-04,Facebook Ads,11.67,False
+LEAD-1147,2023-01-21,Indicação,0.0,False
+LEAD-1148,2023-12-27,Indicação,0.0,False
+LEAD-1149,2023-05-21,Orgânico,0.0,False
+LEAD-1150,2023-10-06,LinkedIn,23.77,False
+LEAD-1151,2023-10-28,LinkedIn,28.35,False
+LEAD-1152,2023-07-12,Indicação,0.0,False
+LEAD-1153,2023-07-27,Facebook Ads,11.47,False
+LEAD-1154,2023-09-04,Orgânico,0.0,False
+LEAD-1155,2023-03-13,Facebook Ads,8.92,False
+LEAD-1156,2023-05-24,Google Ads,13.12,False
+LEAD-1157,2023-03-02,LinkedIn,24.15,False
+LEAD-1158,2023-02-28,Facebook Ads,9.92,False
+LEAD-1159,2023-03-24,LinkedIn,24.11,False
+LEAD-1160,2023-03-07,LinkedIn,21.61,False
+LEAD-1161,2023-01-21,Orgânico,0.0,False
+LEAD-1162,2023-03-27,Google Ads,13.08,True
+LEAD-1163,2023-11-03,Indicação,0.0,False
+LEAD-1164,2023-12-05,Orgânico,0.0,True
+LEAD-1165,2023-04-21,Facebook Ads,11.97,False
+LEAD-1166,2023-03-29,Google Ads,14.46,False
+LEAD-1167,2023-10-26,Orgânico,0.0,False
+LEAD-1168,2023-12-04,Facebook Ads,8.67,False
+LEAD-1169,2023-08-21,LinkedIn,20.69,False
+LEAD-1170,2023-03-09,Google Ads,13.21,False
+LEAD-1171,2023-09-16,LinkedIn,28.27,False
+LEAD-1172,2023-04-01,Facebook Ads,10.46,False
+LEAD-1173,2023-09-30,Facebook Ads,8.47,False
+LEAD-1174,2023-03-08,Indicação,0.0,False
+LEAD-1175,2023-01-01,Orgânico,0.0,True
+LEAD-1176,2023-11-29,Facebook Ads,9.68,False
+LEAD-1177,2023-12-24,Facebook Ads,8.92,False
+LEAD-1178,2023-07-15,Facebook Ads,11.22,True
+LEAD-1179,2023-12-23,LinkedIn,24.25,False
+LEAD-1180,2023-04-30,Indicação,0.0,False
+LEAD-1181,2023-11-03,Orgânico,0.0,False
+LEAD-1182,2023-04-07,Google Ads,16.46,False
+LEAD-1183,2023-09-25,Google Ads,12.04,False
+LEAD-1184,2023-12-19,Orgânico,0.0,False
+LEAD-1185,2023-02-24,Google Ads,15.91,False
+LEAD-1186,2023-10-02,Facebook Ads,9.46,False
+LEAD-1187,2023-12-15,Facebook Ads,8.81,False
+LEAD-1188,2023-10-13,Facebook Ads,9.48,False
+LEAD-1189,2023-05-10,Indicação,0.0,False
+LEAD-1190,2023-12-28,Facebook Ads,8.55,False
+LEAD-1191,2023-03-02,Orgânico,0.0,False
+LEAD-1192,2023-12-25,Indicação,0.0,False
+LEAD-1193,2023-09-18,Facebook Ads,9.35,False
+LEAD-1194,2023-12-23,LinkedIn,20.52,False
+LEAD-1195,2023-11-22,Google Ads,12.55,False
+LEAD-1196,2023-11-04,Facebook Ads,8.26,False
+LEAD-1197,2023-02-10,LinkedIn,27.24,True
+LEAD-1198,2023-07-25,LinkedIn,25.21,False
+LEAD-1199,2023-11-02,Google Ads,16.64,False
+LEAD-1200,2023-09-11,Facebook Ads,8.81,False
+LEAD-1201,2023-09-23,Google Ads,12.2,False
+LEAD-1202,2023-09-22,LinkedIn,26.15,False
+LEAD-1203,2023-07-04,Google Ads,12.0,False
+LEAD-1204,2023-05-22,Orgânico,0.0,False
+LEAD-1205,2023-07-22,Facebook Ads,8.8,False
+LEAD-1206,2023-12-27,Google Ads,12.54,False
+LEAD-1207,2023-10-14,Indicação,0.0,False
+LEAD-1208,2023-05-22,Google Ads,17.78,False
+LEAD-1209,2023-07-26,LinkedIn,22.61,False
+LEAD-1210,2023-02-24,LinkedIn,25.03,False
+LEAD-1211,2023-03-01,Orgânico,0.0,True
+LEAD-1212,2023-10-03,Orgânico,0.0,False
+LEAD-1213,2023-12-22,Facebook Ads,9.51,False
+LEAD-1214,2023-05-05,Orgânico,0.0,True
+LEAD-1215,2023-08-23,LinkedIn,28.97,False
+LEAD-1216,2023-09-04,Google Ads,12.41,False
+LEAD-1217,2023-04-23,LinkedIn,22.3,False
+LEAD-1218,2023-06-30,Facebook Ads,8.04,False
+LEAD-1219,2023-05-08,Google Ads,14.39,False
+LEAD-1220,2023-06-25,Google Ads,17.59,False
+LEAD-1221,2023-07-01,Google Ads,15.44,False
+LEAD-1222,2023-12-16,Indicação,0.0,False
+LEAD-1223,2023-04-13,Google Ads,13.45,False
+LEAD-1224,2023-04-28,Google Ads,13.5,False
+LEAD-1225,2023-03-21,Orgânico,0.0,False
+LEAD-1226,2023-02-10,LinkedIn,26.63,False
+LEAD-1227,2023-10-05,Indicação,0.0,True
+LEAD-1228,2023-07-10,LinkedIn,24.92,True
+LEAD-1229,2023-10-22,Orgânico,0.0,False
+LEAD-1230,2023-09-19,Google Ads,13.33,False
+LEAD-1231,2023-01-28,Facebook Ads,9.69,True
+LEAD-1232,2023-01-17,Facebook Ads,9.57,False
+LEAD-1233,2023-03-31,Facebook Ads,8.48,False
+LEAD-1234,2023-06-11,LinkedIn,20.12,False
+LEAD-1235,2023-10-25,Google Ads,14.17,False
+LEAD-1236,2023-04-06,Facebook Ads,8.95,False
+LEAD-1237,2023-11-10,Facebook Ads,8.74,False
+LEAD-1238,2023-08-03,Orgânico,0.0,False
+LEAD-1239,2023-07-25,Google Ads,13.08,False
+LEAD-1240,2023-10-22,LinkedIn,28.14,False
+LEAD-1241,2023-05-01,LinkedIn,28.56,False
+LEAD-1242,2023-03-18,Facebook Ads,8.04,False
+LEAD-1243,2023-03-10,Indicação,0.0,True
+LEAD-1244,2023-09-22,Facebook Ads,9.26,False
+LEAD-1245,2023-05-09,LinkedIn,25.68,False
+LEAD-1246,2023-12-20,Google Ads,13.29,False
+LEAD-1247,2023-11-19,Google Ads,16.47,False
+LEAD-1248,2023-07-04,LinkedIn,29.32,False
+LEAD-1249,2023-01-11,Facebook Ads,9.4,False
+LEAD-1250,2023-11-07,Google Ads,15.46,False
+LEAD-1251,2023-03-31,Indicação,0.0,False
+LEAD-1252,2023-06-16,LinkedIn,24.87,False
+LEAD-1253,2023-02-10,Facebook Ads,9.15,False
+LEAD-1254,2023-03-16,Orgânico,0.0,False
+LEAD-1255,2023-06-22,Facebook Ads,10.45,False
+LEAD-1256,2023-02-06,Google Ads,14.06,False
+LEAD-1257,2023-12-01,Google Ads,13.6,False
+LEAD-1258,2023-05-19,Orgânico,0.0,True
+LEAD-1259,2023-07-05,Orgânico,0.0,False
+LEAD-1260,2023-08-19,Facebook Ads,8.74,False
+LEAD-1261,2023-05-01,LinkedIn,29.4,False
+LEAD-1262,2023-02-10,Google Ads,14.38,False
+LEAD-1263,2023-08-31,Facebook Ads,8.11,False
+LEAD-1264,2023-02-12,Google Ads,15.71,False
+LEAD-1265,2023-07-19,Facebook Ads,8.99,False
+LEAD-1266,2023-11-17,Google Ads,15.16,False
+LEAD-1267,2023-01-18,LinkedIn,28.6,False
+LEAD-1268,2023-09-01,Facebook Ads,11.48,True
+LEAD-1269,2023-10-08,Facebook Ads,11.88,False
+LEAD-1270,2023-04-01,LinkedIn,24.57,False
+LEAD-1271,2023-10-16,Facebook Ads,10.56,False
+LEAD-1272,2023-06-27,Facebook Ads,8.91,False
+LEAD-1273,2023-06-07,Facebook Ads,9.04,False
+LEAD-1274,2023-01-01,Facebook Ads,11.03,False
+LEAD-1275,2023-05-27,Facebook Ads,8.03,True
+LEAD-1276,2023-09-02,Google Ads,16.6,False
+LEAD-1277,2023-11-02,Google Ads,12.04,False
+LEAD-1278,2023-07-30,Orgânico,0.0,False
+LEAD-1279,2023-05-08,Google Ads,16.42,False
+LEAD-1280,2023-07-13,Google Ads,12.48,False
+LEAD-1281,2023-09-22,Orgânico,0.0,True
+LEAD-1282,2023-12-22,LinkedIn,22.85,False
+LEAD-1283,2023-05-18,Facebook Ads,11.41,False
+LEAD-1284,2023-05-29,Google Ads,14.73,False
+LEAD-1285,2023-12-25,LinkedIn,21.88,False
+LEAD-1286,2023-01-26,Indicação,0.0,False
+LEAD-1287,2023-02-22,Google Ads,12.75,False
+LEAD-1288,2023-01-05,Google Ads,12.9,False
+LEAD-1289,2023-06-25,Facebook Ads,11.14,False
+LEAD-1290,2023-07-10,Facebook Ads,11.17,False
+LEAD-1291,2023-03-16,Google Ads,16.65,False
+LEAD-1292,2023-08-29,Google Ads,17.37,False
+LEAD-1293,2023-07-15,Orgânico,0.0,False
+LEAD-1294,2023-05-08,Facebook Ads,11.9,False
+LEAD-1295,2023-01-18,Google Ads,16.41,False
+LEAD-1296,2023-12-07,Indicação,0.0,False
+LEAD-1297,2023-12-15,Indicação,0.0,True
+LEAD-1298,2023-03-23,LinkedIn,20.42,True
+LEAD-1299,2023-09-24,Google Ads,14.89,False
+LEAD-1300,2023-07-04,Orgânico,0.0,True
+LEAD-1301,2023-04-22,Indicação,0.0,False
+LEAD-1302,2023-08-11,Facebook Ads,8.67,False
+LEAD-1303,2023-03-03,Facebook Ads,8.97,True
+LEAD-1304,2023-10-25,Orgânico,0.0,False
+LEAD-1305,2023-11-02,Google Ads,16.62,False
+LEAD-1306,2023-09-13,Google Ads,15.71,True
+LEAD-1307,2023-11-17,Google Ads,14.13,False
+LEAD-1308,2023-10-02,Orgânico,0.0,False
+LEAD-1309,2023-04-30,Facebook Ads,10.23,False
+LEAD-1310,2023-06-27,Orgânico,0.0,False
+LEAD-1311,2023-04-09,Google Ads,14.27,False
+LEAD-1312,2023-05-09,Orgânico,0.0,False
+LEAD-1313,2023-08-13,LinkedIn,25.43,False
+LEAD-1314,2023-10-18,Google Ads,14.09,False
+LEAD-1315,2023-05-21,Orgânico,0.0,False
+LEAD-1316,2023-10-11,Google Ads,15.19,False
+LEAD-1317,2023-05-15,Facebook Ads,9.82,False
+LEAD-1318,2023-09-17,Facebook Ads,8.74,False
+LEAD-1319,2023-07-06,Orgânico,0.0,False
+LEAD-1320,2023-02-02,LinkedIn,25.39,False
+LEAD-1321,2023-09-26,LinkedIn,27.66,False
+LEAD-1322,2023-05-25,Facebook Ads,10.56,False
+LEAD-1323,2023-09-25,LinkedIn,20.44,True
+LEAD-1324,2023-04-02,Orgânico,0.0,False
+LEAD-1325,2023-09-06,Google Ads,12.19,False
+LEAD-1326,2023-07-18,LinkedIn,25.26,False
+LEAD-1327,2023-05-12,Google Ads,13.32,False
+LEAD-1328,2023-01-07,Indicação,0.0,False
+LEAD-1329,2023-09-09,Indicação,0.0,True
+LEAD-1330,2023-08-28,Orgânico,0.0,False
+LEAD-1331,2023-10-13,Orgânico,0.0,True
+LEAD-1332,2023-07-08,Orgânico,0.0,False
+LEAD-1333,2023-11-12,Google Ads,12.24,False
+LEAD-1334,2023-06-05,Google Ads,13.3,False
+LEAD-1335,2023-02-21,Orgânico,0.0,False
+LEAD-1336,2023-04-08,Google Ads,15.94,False
+LEAD-1337,2023-04-02,LinkedIn,25.58,False
+LEAD-1338,2023-11-23,LinkedIn,26.74,False
+LEAD-1339,2023-08-07,Orgânico,0.0,False
+LEAD-1340,2023-04-03,Facebook Ads,10.02,False
+LEAD-1341,2023-10-01,Indicação,0.0,False
+LEAD-1342,2023-06-30,Indicação,0.0,False
+LEAD-1343,2023-06-16,Orgânico,0.0,False
+LEAD-1344,2023-11-21,Facebook Ads,10.9,False
+LEAD-1345,2023-10-16,Facebook Ads,9.5,False
+LEAD-1346,2023-05-11,Facebook Ads,9.81,True
+LEAD-1347,2023-01-01,Orgânico,0.0,True
+LEAD-1348,2023-11-02,Google Ads,12.81,False
+LEAD-1349,2023-01-04,Facebook Ads,8.89,False
+LEAD-1350,2023-01-12,Orgânico,0.0,True
+LEAD-1351,2023-05-22,Indicação,0.0,False
+LEAD-1352,2023-10-20,Indicação,0.0,False
+LEAD-1353,2023-01-20,Facebook Ads,8.62,False
+LEAD-1354,2023-10-26,Google Ads,13.54,False
+LEAD-1355,2023-10-20,Facebook Ads,11.67,False
+LEAD-1356,2023-06-16,Orgânico,0.0,False
+LEAD-1357,2023-12-20,Orgânico,0.0,True
+LEAD-1358,2023-02-18,LinkedIn,23.0,False
+LEAD-1359,2023-10-23,Facebook Ads,11.12,True
+LEAD-1360,2023-06-21,Facebook Ads,11.27,False
+LEAD-1361,2023-03-03,Orgânico,0.0,False
+LEAD-1362,2023-12-01,Orgânico,0.0,True
+LEAD-1363,2023-11-21,Orgânico,0.0,False
+LEAD-1364,2023-06-06,Facebook Ads,9.28,False
+LEAD-1365,2023-06-17,Facebook Ads,8.88,False
+LEAD-1366,2023-07-21,Indicação,0.0,True
+LEAD-1367,2023-10-22,Facebook Ads,8.89,False
+LEAD-1368,2023-07-21,Google Ads,14.02,False
+LEAD-1369,2023-01-26,Facebook Ads,9.05,False
+LEAD-1370,2023-08-11,Orgânico,0.0,False
+LEAD-1371,2023-03-11,Facebook Ads,8.79,False
+LEAD-1372,2023-10-20,Google Ads,15.7,False
+LEAD-1373,2023-05-07,Google Ads,13.6,False
+LEAD-1374,2023-12-17,Indicação,0.0,False
+LEAD-1375,2023-12-10,Facebook Ads,9.46,False
+LEAD-1376,2023-06-26,LinkedIn,20.24,False
+LEAD-1377,2023-06-29,LinkedIn,29.9,False
+LEAD-1378,2023-03-16,Facebook Ads,11.7,False
+LEAD-1379,2023-12-17,Facebook Ads,11.03,False
+LEAD-1380,2023-02-27,Orgânico,0.0,False
+LEAD-1381,2023-11-14,Indicação,0.0,True
+LEAD-1382,2023-05-28,Google Ads,16.16,False
+LEAD-1383,2023-08-19,Facebook Ads,9.33,False
+LEAD-1384,2023-04-19,Google Ads,15.14,False
+LEAD-1385,2023-09-05,LinkedIn,29.92,False
+LEAD-1386,2023-12-09,Google Ads,15.5,False
+LEAD-1387,2023-01-23,Google Ads,12.36,False
+LEAD-1388,2023-12-23,LinkedIn,20.53,False
+LEAD-1389,2023-01-05,Google Ads,15.96,False
+LEAD-1390,2023-12-04,Facebook Ads,8.43,False
+LEAD-1391,2023-11-29,Facebook Ads,11.92,False
+LEAD-1392,2023-12-30,Google Ads,13.89,False
+LEAD-1393,2023-09-30,Google Ads,13.19,True
+LEAD-1394,2023-10-15,Indicação,0.0,False
+LEAD-1395,2023-05-07,Indicação,0.0,False
+LEAD-1396,2023-09-08,Facebook Ads,8.63,False
+LEAD-1397,2023-06-30,Facebook Ads,9.21,True
+LEAD-1398,2023-09-14,Google Ads,12.37,False
+LEAD-1399,2023-07-18,Orgânico,0.0,True
+LEAD-1400,2023-01-16,Indicação,0.0,True
+LEAD-1401,2023-04-26,Google Ads,17.38,False
+LEAD-1402,2023-02-14,Orgânico,0.0,False
+LEAD-1403,2023-12-14,LinkedIn,26.26,False
+LEAD-1404,2023-05-04,LinkedIn,24.26,False
+LEAD-1405,2023-11-06,Facebook Ads,10.17,False
+LEAD-1406,2023-03-12,LinkedIn,26.84,False
+LEAD-1407,2023-03-12,Facebook Ads,10.82,False
+LEAD-1408,2023-03-11,Facebook Ads,11.64,False
+LEAD-1409,2023-12-02,Indicação,0.0,True
+LEAD-1410,2023-06-12,Google Ads,15.2,False
+LEAD-1411,2023-04-05,Facebook Ads,11.52,False
+LEAD-1412,2023-06-13,Orgânico,0.0,False
+LEAD-1413,2023-07-30,Facebook Ads,10.98,False
+LEAD-1414,2023-11-23,Indicação,0.0,False
+LEAD-1415,2023-04-07,Google Ads,13.11,False
+LEAD-1416,2023-11-10,LinkedIn,26.06,False
+LEAD-1417,2023-11-02,Google Ads,16.12,False
+LEAD-1418,2023-12-19,Orgânico,0.0,False
+LEAD-1419,2023-11-06,Facebook Ads,10.6,False
+LEAD-1420,2023-07-18,Facebook Ads,8.55,False
+LEAD-1421,2023-01-17,Facebook Ads,11.88,True
+LEAD-1422,2023-07-31,Google Ads,16.03,False
+LEAD-1423,2023-04-15,Google Ads,17.56,True
+LEAD-1424,2023-11-12,Facebook Ads,9.3,False
+LEAD-1425,2023-05-07,Facebook Ads,11.1,False
+LEAD-1426,2023-07-14,Orgânico,0.0,False
+LEAD-1427,2023-10-20,LinkedIn,25.25,False
+LEAD-1428,2023-01-20,Facebook Ads,9.81,False
+LEAD-1429,2023-01-22,Orgânico,0.0,False
+LEAD-1430,2023-10-03,Facebook Ads,10.94,False
+LEAD-1431,2023-09-22,Orgânico,0.0,True
+LEAD-1432,2023-04-08,Google Ads,14.39,False
+LEAD-1433,2023-05-27,Facebook Ads,9.69,False
+LEAD-1434,2023-01-28,LinkedIn,29.04,False
+LEAD-1435,2023-11-27,Facebook Ads,10.89,False
+LEAD-1436,2023-10-27,Indicação,0.0,False
+LEAD-1437,2023-03-11,Facebook Ads,9.29,False
+LEAD-1438,2023-08-21,LinkedIn,27.13,False
+LEAD-1439,2023-08-21,Google Ads,13.94,False
+LEAD-1440,2023-12-31,Orgânico,0.0,True
+LEAD-1441,2023-03-05,Google Ads,16.24,False
+LEAD-1442,2023-02-13,Facebook Ads,9.54,False
+LEAD-1443,2023-09-19,LinkedIn,21.6,False
+LEAD-1444,2023-01-23,Orgânico,0.0,True
+LEAD-1445,2023-10-17,Orgânico,0.0,True
+LEAD-1446,2023-03-25,Orgânico,0.0,False
+LEAD-1447,2023-12-31,Google Ads,13.85,False
+LEAD-1448,2023-08-17,Google Ads,13.08,False
+LEAD-1449,2023-04-14,Google Ads,16.59,False
+LEAD-1450,2023-09-12,Orgânico,0.0,False
+LEAD-1451,2023-01-03,LinkedIn,24.93,False
+LEAD-1452,2023-12-04,Facebook Ads,9.64,False
+LEAD-1453,2023-11-04,Google Ads,17.29,False
+LEAD-1454,2023-11-18,LinkedIn,28.25,False
+LEAD-1455,2023-03-17,Google Ads,14.09,False
+LEAD-1456,2023-01-17,LinkedIn,28.38,False
+LEAD-1457,2023-02-14,Google Ads,14.5,False
+LEAD-1458,2023-12-11,Google Ads,15.97,False
+LEAD-1459,2023-10-21,Orgânico,0.0,False
+LEAD-1460,2023-08-22,Orgânico,0.0,False
+LEAD-1461,2023-01-19,Google Ads,13.8,False
+LEAD-1462,2023-07-14,Orgânico,0.0,True
+LEAD-1463,2023-10-09,Google Ads,14.82,False
+LEAD-1464,2023-05-21,Facebook Ads,9.66,False
+LEAD-1465,2023-04-18,LinkedIn,21.09,False
+LEAD-1466,2023-11-19,Facebook Ads,8.35,False
+LEAD-1467,2023-11-06,Indicação,0.0,True
+LEAD-1468,2023-05-28,Facebook Ads,11.39,False
+LEAD-1469,2023-10-22,Indicação,0.0,False
+LEAD-1470,2023-03-08,LinkedIn,24.96,False
+LEAD-1471,2023-09-12,Facebook Ads,8.72,False
+LEAD-1472,2023-12-29,Google Ads,13.16,False
+LEAD-1473,2023-08-27,LinkedIn,21.18,False
+LEAD-1474,2023-11-12,Indicação,0.0,False
+LEAD-1475,2023-06-20,Facebook Ads,11.22,False
+LEAD-1476,2023-11-24,Google Ads,13.69,False
+LEAD-1477,2023-06-07,Facebook Ads,10.2,False
+LEAD-1478,2023-02-28,LinkedIn,23.41,False
+LEAD-1479,2023-11-12,Indicação,0.0,True
+LEAD-1480,2023-04-10,Facebook Ads,9.35,False
+LEAD-1481,2023-08-31,Orgânico,0.0,False
+LEAD-1482,2023-09-04,Google Ads,14.76,False
+LEAD-1483,2023-06-21,Facebook Ads,11.26,True
+LEAD-1484,2023-01-29,Orgânico,0.0,False
+LEAD-1485,2023-12-14,Facebook Ads,10.14,False
+LEAD-1486,2023-12-17,Facebook Ads,11.66,False
+LEAD-1487,2023-02-03,Indicação,0.0,False
+LEAD-1488,2023-01-16,Facebook Ads,9.5,False
+LEAD-1489,2023-03-26,LinkedIn,23.9,False
+LEAD-1490,2023-06-07,Orgânico,0.0,False
+LEAD-1491,2023-01-17,Google Ads,12.52,False
+LEAD-1492,2023-07-10,Facebook Ads,11.8,False
+LEAD-1493,2023-06-04,Google Ads,14.25,False
+LEAD-1494,2023-04-14,Indicação,0.0,False
+LEAD-1495,2023-01-13,Orgânico,0.0,True
+LEAD-1496,2023-03-20,Google Ads,17.54,False
+LEAD-1497,2023-09-26,Facebook Ads,9.31,False
+LEAD-1498,2023-02-20,Orgânico,0.0,True
+LEAD-1499,2023-12-13,Indicação,0.0,False
+LEAD-1500,2023-01-19,Facebook Ads,10.85,False
+LEAD-1501,2023-01-03,Facebook Ads,8.18,False
+LEAD-1502,2023-02-14,Facebook Ads,11.56,False
+LEAD-1503,2023-12-04,Orgânico,0.0,False
+LEAD-1504,2023-06-09,LinkedIn,22.1,False
+LEAD-1505,2023-05-27,Google Ads,13.91,False
+LEAD-1506,2023-03-02,Google Ads,12.94,False
+LEAD-1507,2023-11-15,LinkedIn,21.02,False
+LEAD-1508,2023-10-09,Facebook Ads,8.57,False
+LEAD-1509,2023-05-26,LinkedIn,21.71,False
+LEAD-1510,2023-06-23,Facebook Ads,8.2,False
+LEAD-1511,2023-12-12,Google Ads,14.3,False
+LEAD-1512,2023-07-20,Google Ads,15.58,False
+LEAD-1513,2023-12-20,LinkedIn,26.16,False
+LEAD-1514,2023-04-12,Orgânico,0.0,False
+LEAD-1515,2023-10-01,Google Ads,17.54,False
+LEAD-1516,2023-10-18,Google Ads,16.88,True
+LEAD-1517,2023-08-28,Google Ads,13.86,False
+LEAD-1518,2023-08-27,Facebook Ads,11.79,False
+LEAD-1519,2023-11-12,Google Ads,14.18,False
+LEAD-1520,2023-12-07,Facebook Ads,11.44,False
+LEAD-1521,2023-09-07,Google Ads,14.85,False
+LEAD-1522,2023-08-25,Orgânico,0.0,False
+LEAD-1523,2023-06-28,LinkedIn,21.27,False
+LEAD-1524,2023-02-24,Facebook Ads,10.6,False
+LEAD-1525,2023-09-30,Facebook Ads,10.36,False
+LEAD-1526,2023-05-05,Facebook Ads,11.9,False
+LEAD-1527,2023-06-24,Google Ads,16.16,False
+LEAD-1528,2023-08-11,LinkedIn,23.42,False
+LEAD-1529,2023-03-30,LinkedIn,20.78,True
+LEAD-1530,2023-10-21,Orgânico,0.0,False
+LEAD-1531,2023-11-02,Facebook Ads,10.22,False
+LEAD-1532,2023-04-01,Facebook Ads,9.62,False
+LEAD-1533,2023-12-17,Orgânico,0.0,True
+LEAD-1534,2023-07-14,Facebook Ads,10.58,False
+LEAD-1535,2023-04-22,Orgânico,0.0,True
+LEAD-1536,2023-11-22,Orgânico,0.0,True
+LEAD-1537,2023-12-05,Google Ads,15.19,False
+LEAD-1538,2023-10-23,Facebook Ads,8.82,False
+LEAD-1539,2023-06-03,LinkedIn,29.13,False
+LEAD-1540,2023-08-11,Orgânico,0.0,True
+LEAD-1541,2023-02-15,LinkedIn,26.11,False
+LEAD-1542,2023-03-07,Orgânico,0.0,False
+LEAD-1543,2023-10-09,Indicação,0.0,False
+LEAD-1544,2023-10-14,Orgânico,0.0,False
+LEAD-1545,2023-05-25,Orgânico,0.0,False
+LEAD-1546,2023-12-26,LinkedIn,26.25,False
+LEAD-1547,2023-07-27,Facebook Ads,10.18,False
+LEAD-1548,2023-09-01,Google Ads,15.33,False
+LEAD-1549,2023-07-04,Orgânico,0.0,False
+LEAD-1550,2023-12-10,Google Ads,12.07,False
+LEAD-1551,2023-03-15,Orgânico,0.0,False
+LEAD-1552,2023-08-12,Indicação,0.0,False
+LEAD-1553,2023-03-12,LinkedIn,24.16,False
+LEAD-1554,2023-12-23,LinkedIn,24.26,False
+LEAD-1555,2023-09-18,Facebook Ads,11.28,False
+LEAD-1556,2023-04-26,Google Ads,15.63,False
+LEAD-1557,2023-05-02,Orgânico,0.0,False
+LEAD-1558,2023-10-07,LinkedIn,20.33,False
+LEAD-1559,2023-09-05,Orgânico,0.0,False
+LEAD-1560,2023-09-04,Indicação,0.0,False
+LEAD-1561,2023-09-27,Indicação,0.0,True
+LEAD-1562,2023-05-24,Facebook Ads,8.31,False
+LEAD-1563,2023-02-15,Google Ads,15.78,False
+LEAD-1564,2023-12-09,Google Ads,15.8,False
+LEAD-1565,2023-06-09,LinkedIn,29.04,False
+LEAD-1566,2023-01-06,Facebook Ads,10.05,False
+LEAD-1567,2023-06-19,Facebook Ads,11.84,False
+LEAD-1568,2023-05-29,Google Ads,16.17,False
+LEAD-1569,2023-06-05,Orgânico,0.0,False
+LEAD-1570,2023-02-01,LinkedIn,25.78,False
+LEAD-1571,2023-12-03,Indicação,0.0,True
+LEAD-1572,2023-11-16,Google Ads,14.91,False
+LEAD-1573,2023-02-09,Orgânico,0.0,False
+LEAD-1574,2023-03-09,LinkedIn,22.75,False
+LEAD-1575,2023-02-27,LinkedIn,29.1,False
+LEAD-1576,2023-12-04,Facebook Ads,11.23,False
+LEAD-1577,2023-12-25,Google Ads,13.08,False
+LEAD-1578,2023-01-17,Facebook Ads,8.34,False
+LEAD-1579,2023-03-20,Orgânico,0.0,True
+LEAD-1580,2023-07-31,Orgânico,0.0,False
+LEAD-1581,2023-08-14,Orgânico,0.0,False
+LEAD-1582,2023-10-23,Orgânico,0.0,False
+LEAD-1583,2023-11-25,Google Ads,16.92,False
+LEAD-1584,2023-08-26,Facebook Ads,9.21,False
+LEAD-1585,2023-09-30,Google Ads,16.1,False
+LEAD-1586,2023-05-15,Google Ads,17.22,False
+LEAD-1587,2023-08-18,Facebook Ads,9.26,False
+LEAD-1588,2023-01-22,Google Ads,15.19,False
+LEAD-1589,2023-08-10,LinkedIn,26.52,False
+LEAD-1590,2023-05-19,Google Ads,12.59,False
+LEAD-1591,2023-07-20,Facebook Ads,10.7,False
+LEAD-1592,2023-12-11,LinkedIn,21.95,False
+LEAD-1593,2023-12-20,Indicação,0.0,False
+LEAD-1594,2023-01-06,LinkedIn,28.32,False
+LEAD-1595,2023-02-20,Facebook Ads,10.74,False
+LEAD-1596,2023-05-26,Google Ads,12.2,False
+LEAD-1597,2023-01-30,Indicação,0.0,False
+LEAD-1598,2023-04-22,Indicação,0.0,False
+LEAD-1599,2023-12-29,Indicação,0.0,False
+LEAD-1600,2023-11-06,Google Ads,15.94,False
+LEAD-1601,2023-10-17,Orgânico,0.0,False
+LEAD-1602,2023-02-26,LinkedIn,22.53,False
+LEAD-1603,2023-02-08,LinkedIn,29.23,False
+LEAD-1604,2023-08-07,LinkedIn,26.68,False
+LEAD-1605,2023-05-12,Google Ads,12.44,False
+LEAD-1606,2023-07-15,Facebook Ads,11.98,False
+LEAD-1607,2023-05-16,Google Ads,12.42,True
+LEAD-1608,2023-04-13,LinkedIn,21.78,False
+LEAD-1609,2023-03-15,Facebook Ads,9.73,False
+LEAD-1610,2023-02-24,Indicação,0.0,True
+LEAD-1611,2023-02-22,Google Ads,12.42,False
+LEAD-1612,2023-08-17,Google Ads,14.99,False
+LEAD-1613,2023-01-01,Indicação,0.0,False
+LEAD-1614,2023-05-17,Google Ads,13.98,False
+LEAD-1615,2023-01-02,Facebook Ads,11.76,False
+LEAD-1616,2023-08-12,Facebook Ads,10.91,False
+LEAD-1617,2023-02-05,Facebook Ads,8.01,True
+LEAD-1618,2023-09-04,Google Ads,15.21,True
+LEAD-1619,2023-06-20,LinkedIn,24.01,False
+LEAD-1620,2023-11-28,Google Ads,15.21,True
+LEAD-1621,2023-02-11,Orgânico,0.0,True
+LEAD-1622,2023-05-29,LinkedIn,21.77,False
+LEAD-1623,2023-07-16,LinkedIn,22.99,False
+LEAD-1624,2023-02-24,LinkedIn,23.59,False
+LEAD-1625,2023-11-20,Facebook Ads,8.76,False
+LEAD-1626,2023-01-13,Orgânico,0.0,False
+LEAD-1627,2023-09-08,Facebook Ads,11.17,False
+LEAD-1628,2023-09-13,Facebook Ads,11.34,False
+LEAD-1629,2023-01-09,Google Ads,12.34,False
+LEAD-1630,2023-01-22,Facebook Ads,8.85,False
+LEAD-1631,2023-09-25,Facebook Ads,10.71,False
+LEAD-1632,2023-03-18,Orgânico,0.0,False
+LEAD-1633,2023-02-06,Google Ads,12.85,False
+LEAD-1634,2023-08-30,Indicação,0.0,False
+LEAD-1635,2023-05-05,Orgânico,0.0,False
+LEAD-1636,2023-03-30,LinkedIn,29.05,False
+LEAD-1637,2023-02-19,Facebook Ads,8.68,False
+LEAD-1638,2023-02-24,Google Ads,15.57,False
+LEAD-1639,2023-02-02,Orgânico,0.0,False
+LEAD-1640,2023-12-14,Facebook Ads,8.48,False
+LEAD-1641,2023-10-07,Google Ads,17.02,False
+LEAD-1642,2023-01-24,LinkedIn,23.36,False
+LEAD-1643,2023-03-14,Orgânico,0.0,False
+LEAD-1644,2023-07-09,LinkedIn,24.39,True
+LEAD-1645,2023-01-21,Google Ads,16.75,False
+LEAD-1646,2023-07-12,Orgânico,0.0,False
+LEAD-1647,2023-09-07,Google Ads,12.04,True
+LEAD-1648,2023-12-28,LinkedIn,28.87,False
+LEAD-1649,2023-09-01,LinkedIn,22.06,False
+LEAD-1650,2023-09-25,Facebook Ads,8.96,False
+LEAD-1651,2023-12-21,Google Ads,13.08,False
+LEAD-1652,2023-02-15,LinkedIn,27.83,False
+LEAD-1653,2023-01-03,LinkedIn,21.92,True
+LEAD-1654,2023-02-18,LinkedIn,28.63,True
+LEAD-1655,2023-09-17,Google Ads,16.62,False
+LEAD-1656,2023-05-22,Google Ads,12.68,False
+LEAD-1657,2023-08-31,Facebook Ads,8.64,True
+LEAD-1658,2023-01-28,LinkedIn,22.85,False
+LEAD-1659,2023-06-21,LinkedIn,28.9,False
+LEAD-1660,2023-02-23,Orgânico,0.0,True
+LEAD-1661,2023-04-01,Google Ads,12.17,False
+LEAD-1662,2023-02-06,Orgânico,0.0,True
+LEAD-1663,2023-10-31,LinkedIn,24.19,False
+LEAD-1664,2023-06-16,Google Ads,12.66,False
+LEAD-1665,2023-05-02,Orgânico,0.0,True
+LEAD-1666,2023-07-12,Orgânico,0.0,False
+LEAD-1667,2023-10-27,Facebook Ads,11.56,False
+LEAD-1668,2023-11-09,Facebook Ads,9.55,False
+LEAD-1669,2023-04-10,LinkedIn,29.76,False
+LEAD-1670,2023-03-07,Google Ads,15.41,False
+LEAD-1671,2023-02-26,Orgânico,0.0,False
+LEAD-1672,2023-03-29,Orgânico,0.0,False
+LEAD-1673,2023-06-01,LinkedIn,27.9,False
+LEAD-1674,2023-11-10,Indicação,0.0,False
+LEAD-1675,2023-10-11,Orgânico,0.0,False
+LEAD-1676,2023-09-25,Facebook Ads,11.98,False
+LEAD-1677,2023-08-25,Google Ads,16.38,False
+LEAD-1678,2023-05-07,Google Ads,14.61,False
+LEAD-1679,2023-10-30,Indicação,0.0,True
+LEAD-1680,2023-01-03,Facebook Ads,8.18,True
+LEAD-1681,2023-09-16,Google Ads,15.19,False
+LEAD-1682,2023-12-23,Orgânico,0.0,False
+LEAD-1683,2023-05-04,Google Ads,16.52,False
+LEAD-1684,2023-07-28,Indicação,0.0,False
+LEAD-1685,2023-06-01,Google Ads,17.99,False
+LEAD-1686,2023-12-09,Facebook Ads,10.81,False
+LEAD-1687,2023-10-26,Google Ads,14.73,False
+LEAD-1688,2023-12-27,Facebook Ads,11.16,False
+LEAD-1689,2023-08-26,Orgânico,0.0,False
+LEAD-1690,2023-11-18,Google Ads,17.36,False
+LEAD-1691,2023-01-17,Google Ads,16.52,False
+LEAD-1692,2023-11-10,Facebook Ads,11.18,False
+LEAD-1693,2023-02-11,LinkedIn,23.36,True
+LEAD-1694,2023-09-21,Indicação,0.0,False
+LEAD-1695,2023-01-27,Google Ads,14.19,False
+LEAD-1696,2023-07-07,Facebook Ads,10.59,False
+LEAD-1697,2023-10-15,Orgânico,0.0,False
+LEAD-1698,2023-06-21,Google Ads,12.68,False
+LEAD-1699,2023-10-25,Orgânico,0.0,True
+LEAD-1700,2023-04-26,Facebook Ads,11.59,False
+LEAD-1701,2023-08-05,Google Ads,12.38,False
+LEAD-1702,2023-09-06,Facebook Ads,11.32,False
+LEAD-1703,2023-09-30,LinkedIn,25.33,False
+LEAD-1704,2023-11-14,Facebook Ads,10.69,False
+LEAD-1705,2023-02-03,Google Ads,17.3,False
+LEAD-1706,2023-07-20,Orgânico,0.0,False
+LEAD-1707,2023-02-09,Google Ads,13.66,False
+LEAD-1708,2023-09-12,Google Ads,13.23,True
+LEAD-1709,2023-01-12,Google Ads,17.82,False
+LEAD-1710,2023-03-09,Facebook Ads,9.68,False
+LEAD-1711,2023-01-11,Google Ads,12.38,False
+LEAD-1712,2023-04-29,Orgânico,0.0,False
+LEAD-1713,2023-06-21,Facebook Ads,9.37,False
+LEAD-1714,2023-06-17,Facebook Ads,10.66,False
+LEAD-1715,2023-10-08,Facebook Ads,9.22,False
+LEAD-1716,2023-06-06,Google Ads,13.56,False
+LEAD-1717,2023-05-28,Orgânico,0.0,False
+LEAD-1718,2023-06-30,Google Ads,17.74,False
+LEAD-1719,2023-03-24,Orgânico,0.0,False
+LEAD-1720,2023-03-31,Orgânico,0.0,False
+LEAD-1721,2023-12-08,Orgânico,0.0,False
+LEAD-1722,2023-03-01,Google Ads,13.9,False
+LEAD-1723,2023-05-14,Facebook Ads,8.82,False
+LEAD-1724,2023-12-07,Facebook Ads,9.38,False
+LEAD-1725,2023-10-04,Indicação,0.0,False
+LEAD-1726,2023-03-04,Indicação,0.0,False
+LEAD-1727,2023-09-13,Orgânico,0.0,True
+LEAD-1728,2023-06-13,Google Ads,17.82,False
+LEAD-1729,2023-09-17,Facebook Ads,10.82,False
+LEAD-1730,2023-05-29,Indicação,0.0,True
+LEAD-1731,2023-10-21,LinkedIn,28.0,False
+LEAD-1732,2023-08-15,Facebook Ads,8.45,False
+LEAD-1733,2023-01-21,Google Ads,15.31,False
+LEAD-1734,2023-07-25,LinkedIn,22.2,False
+LEAD-1735,2023-06-17,Google Ads,15.85,False
+LEAD-1736,2023-04-24,Orgânico,0.0,True
+LEAD-1737,2023-04-11,Google Ads,15.23,False
+LEAD-1738,2023-12-10,Indicação,0.0,True
+LEAD-1739,2023-07-21,Google Ads,13.91,False
+LEAD-1740,2023-01-29,Indicação,0.0,False
+LEAD-1741,2023-03-17,Orgânico,0.0,False
+LEAD-1742,2023-07-17,Facebook Ads,9.14,False
+LEAD-1743,2023-08-17,Orgânico,0.0,False
+LEAD-1744,2023-08-16,Orgânico,0.0,False
+LEAD-1745,2023-08-15,Google Ads,16.83,True
+LEAD-1746,2023-08-06,Orgânico,0.0,False
+LEAD-1747,2023-10-28,LinkedIn,21.44,False
+LEAD-1748,2023-09-26,Indicação,0.0,False
+LEAD-1749,2023-10-30,Orgânico,0.0,False
+LEAD-1750,2023-07-29,LinkedIn,22.73,False
+LEAD-1751,2023-08-25,Orgânico,0.0,True
+LEAD-1752,2023-03-12,Google Ads,16.99,False
+LEAD-1753,2023-09-09,Google Ads,16.96,False
+LEAD-1754,2023-06-05,Facebook Ads,10.96,False
+LEAD-1755,2023-01-02,Google Ads,13.8,False
+LEAD-1756,2023-11-22,Facebook Ads,10.62,False
+LEAD-1757,2023-08-02,Google Ads,17.44,False
+LEAD-1758,2023-01-15,Google Ads,13.66,True
+LEAD-1759,2023-02-04,LinkedIn,23.62,False
+LEAD-1760,2023-08-12,Orgânico,0.0,False
+LEAD-1761,2023-09-01,Indicação,0.0,True
+LEAD-1762,2023-07-11,Facebook Ads,10.3,False
+LEAD-1763,2023-03-25,LinkedIn,21.46,False
+LEAD-1764,2023-12-21,Google Ads,12.98,False
+LEAD-1765,2023-08-03,LinkedIn,29.55,False
+LEAD-1766,2023-05-30,Facebook Ads,11.75,False
+LEAD-1767,2023-11-18,Google Ads,12.57,False
+LEAD-1768,2023-10-06,Facebook Ads,9.26,False
+LEAD-1769,2023-06-04,Google Ads,16.19,False
+LEAD-1770,2023-10-01,LinkedIn,28.23,False
+LEAD-1771,2023-09-23,Google Ads,16.67,False
+LEAD-1772,2023-03-25,Google Ads,12.93,False
+LEAD-1773,2023-04-07,Orgânico,0.0,False
+LEAD-1774,2023-12-20,Orgânico,0.0,False
+LEAD-1775,2023-09-30,Orgânico,0.0,True
+LEAD-1776,2023-02-28,Facebook Ads,11.66,False
+LEAD-1777,2023-03-09,Indicação,0.0,False
+LEAD-1778,2023-06-09,LinkedIn,21.39,False
+LEAD-1779,2023-11-02,Facebook Ads,11.88,False
+LEAD-1780,2023-06-05,Google Ads,16.89,False
+LEAD-1781,2023-12-22,Google Ads,13.36,False
+LEAD-1782,2023-03-08,Indicação,0.0,False
+LEAD-1783,2023-02-27,Google Ads,16.65,False
+LEAD-1784,2023-01-22,Google Ads,12.2,False
+LEAD-1785,2023-10-31,Google Ads,12.71,False
+LEAD-1786,2023-02-03,Facebook Ads,8.04,False
+LEAD-1787,2023-03-05,Indicação,0.0,False
+LEAD-1788,2023-04-13,Google Ads,14.11,False
+LEAD-1789,2023-05-23,Indicação,0.0,False
+LEAD-1790,2023-03-24,Orgânico,0.0,True
+LEAD-1791,2023-11-10,Google Ads,15.42,False
+LEAD-1792,2023-10-24,Orgânico,0.0,False
+LEAD-1793,2023-04-09,Indicação,0.0,False
+LEAD-1794,2023-10-03,Google Ads,16.35,True
+LEAD-1795,2023-09-16,Orgânico,0.0,False
+LEAD-1796,2023-12-24,LinkedIn,24.4,True
+LEAD-1797,2023-04-03,Orgânico,0.0,True
+LEAD-1798,2023-08-06,Google Ads,13.37,False
+LEAD-1799,2023-06-10,Google Ads,12.66,False
+LEAD-1800,2023-07-04,Orgânico,0.0,False
+LEAD-1801,2023-01-21,Google Ads,14.96,False
+LEAD-1802,2023-08-22,LinkedIn,23.12,True
+LEAD-1803,2023-08-16,Google Ads,14.44,True
+LEAD-1804,2023-08-08,Google Ads,12.42,False
+LEAD-1805,2023-09-01,Indicação,0.0,False
+LEAD-1806,2023-01-07,Indicação,0.0,False
+LEAD-1807,2023-02-23,Facebook Ads,10.09,False
+LEAD-1808,2023-03-03,Google Ads,14.4,False
+LEAD-1809,2023-02-22,Orgânico,0.0,True
+LEAD-1810,2023-03-28,Google Ads,17.85,False
+LEAD-1811,2023-11-01,Orgânico,0.0,False
+LEAD-1812,2023-04-30,Orgânico,0.0,True
+LEAD-1813,2023-05-23,Orgânico,0.0,True
+LEAD-1814,2023-10-31,Google Ads,16.74,False
+LEAD-1815,2023-07-24,Facebook Ads,10.67,True
+LEAD-1816,2023-09-06,Facebook Ads,8.59,False
+LEAD-1817,2023-03-04,Google Ads,14.98,False
+LEAD-1818,2023-03-10,Google Ads,16.43,False
+LEAD-1819,2023-09-13,LinkedIn,29.72,False
+LEAD-1820,2023-12-14,Facebook Ads,9.21,False
+LEAD-1821,2023-02-09,LinkedIn,25.2,False
+LEAD-1822,2023-08-27,Google Ads,15.97,False
+LEAD-1823,2023-05-14,Facebook Ads,11.24,False
+LEAD-1824,2023-01-10,Indicação,0.0,False
+LEAD-1825,2023-08-09,Orgânico,0.0,False
+LEAD-1826,2023-08-19,Facebook Ads,9.51,False
+LEAD-1827,2023-01-17,Google Ads,15.96,False
+LEAD-1828,2023-12-28,Google Ads,14.58,False
+LEAD-1829,2023-07-19,Facebook Ads,8.44,False
+LEAD-1830,2023-12-04,LinkedIn,25.39,False
+LEAD-1831,2023-10-15,Orgânico,0.0,False
+LEAD-1832,2023-07-20,Google Ads,15.55,False
+LEAD-1833,2023-12-13,Facebook Ads,11.91,False
+LEAD-1834,2023-01-15,LinkedIn,21.28,False
+LEAD-1835,2023-10-26,Google Ads,17.35,False
+LEAD-1836,2023-02-19,Facebook Ads,11.97,False
+LEAD-1837,2023-01-29,LinkedIn,22.48,False
+LEAD-1838,2023-10-31,Google Ads,16.13,False
+LEAD-1839,2023-02-28,Facebook Ads,8.08,False
+LEAD-1840,2023-08-24,LinkedIn,24.22,False
+LEAD-1841,2023-08-04,Google Ads,16.18,False
+LEAD-1842,2023-06-12,Facebook Ads,9.56,False
+LEAD-1843,2023-09-08,Google Ads,16.05,False
+LEAD-1844,2023-09-15,Orgânico,0.0,False
+LEAD-1845,2023-03-27,LinkedIn,23.63,False
+LEAD-1846,2023-09-12,LinkedIn,29.74,False
+LEAD-1847,2023-10-02,Google Ads,13.59,False
+LEAD-1848,2023-10-21,Facebook Ads,8.9,False
+LEAD-1849,2023-02-17,Orgânico,0.0,False
+LEAD-1850,2023-10-31,Facebook Ads,8.27,False
+LEAD-1851,2023-09-01,Facebook Ads,9.39,False
+LEAD-1852,2023-06-04,Facebook Ads,9.2,False
+LEAD-1853,2023-06-10,Google Ads,14.41,False
+LEAD-1854,2023-08-21,LinkedIn,25.48,False
+LEAD-1855,2023-11-18,Orgânico,0.0,True
+LEAD-1856,2023-10-23,Facebook Ads,10.64,False
+LEAD-1857,2023-08-28,Google Ads,15.83,False
+LEAD-1858,2023-08-11,Indicação,0.0,True
+LEAD-1859,2023-01-31,Facebook Ads,9.46,False
+LEAD-1860,2023-03-19,Orgânico,0.0,True
+LEAD-1861,2023-08-11,Facebook Ads,11.44,True
+LEAD-1862,2023-11-21,Google Ads,14.47,False
+LEAD-1863,2023-11-27,Google Ads,16.12,False
+LEAD-1864,2023-05-03,Google Ads,13.15,False
+LEAD-1865,2023-06-08,Facebook Ads,10.24,False
+LEAD-1866,2023-11-28,Indicação,0.0,False
+LEAD-1867,2023-05-20,Google Ads,13.55,False
+LEAD-1868,2023-12-04,LinkedIn,26.44,False
+LEAD-1869,2023-09-06,Orgânico,0.0,False
+LEAD-1870,2023-02-12,Facebook Ads,9.19,False
+LEAD-1871,2023-07-28,Orgânico,0.0,False
+LEAD-1872,2023-02-16,Facebook Ads,11.36,False
+LEAD-1873,2023-05-01,Google Ads,16.41,True
+LEAD-1874,2023-09-25,LinkedIn,25.8,False
+LEAD-1875,2023-09-26,Google Ads,17.31,False
+LEAD-1876,2023-03-04,Orgânico,0.0,False
+LEAD-1877,2023-10-27,Orgânico,0.0,True
+LEAD-1878,2023-05-01,Indicação,0.0,False
+LEAD-1879,2023-02-24,Google Ads,17.82,False
+LEAD-1880,2023-05-11,Orgânico,0.0,False
+LEAD-1881,2023-10-01,Facebook Ads,11.79,False
+LEAD-1882,2023-08-05,Facebook Ads,8.99,False
+LEAD-1883,2023-03-16,Facebook Ads,10.86,False
+LEAD-1884,2023-01-11,LinkedIn,29.05,False
+LEAD-1885,2023-12-06,Orgânico,0.0,False
+LEAD-1886,2023-12-10,Google Ads,15.32,False
+LEAD-1887,2023-12-25,Facebook Ads,11.25,False
+LEAD-1888,2023-05-02,Orgânico,0.0,False
+LEAD-1889,2023-07-21,Indicação,0.0,True
+LEAD-1890,2023-06-04,Google Ads,16.94,False
+LEAD-1891,2023-04-18,Orgânico,0.0,False
+LEAD-1892,2023-08-13,LinkedIn,28.79,False
+LEAD-1893,2023-07-28,Orgânico,0.0,False
+LEAD-1894,2023-02-11,Orgânico,0.0,True
+LEAD-1895,2023-08-30,Orgânico,0.0,True
+LEAD-1896,2023-06-20,Orgânico,0.0,True
+LEAD-1897,2023-02-21,Orgânico,0.0,False
+LEAD-1898,2023-09-17,Google Ads,14.53,False
+LEAD-1899,2023-10-08,Orgânico,0.0,False
+LEAD-1900,2023-01-15,Orgânico,0.0,False
+LEAD-1901,2023-04-05,LinkedIn,27.91,False
+LEAD-1902,2023-07-25,Google Ads,13.83,False
+LEAD-1903,2023-02-26,Google Ads,15.1,True
+LEAD-1904,2023-11-29,Orgânico,0.0,True
+LEAD-1905,2023-12-18,Facebook Ads,11.76,False
+LEAD-1906,2023-03-10,Google Ads,16.12,False
+LEAD-1907,2023-05-25,Google Ads,14.49,False
+LEAD-1908,2023-07-13,Indicação,0.0,True
+LEAD-1909,2023-04-25,Google Ads,12.14,False
+LEAD-1910,2023-11-10,LinkedIn,29.07,True
+LEAD-1911,2023-04-12,Google Ads,17.11,False
+LEAD-1912,2023-11-13,Facebook Ads,9.04,False
+LEAD-1913,2023-07-08,Google Ads,15.4,False
+LEAD-1914,2023-09-27,Facebook Ads,11.68,False
+LEAD-1915,2023-12-11,Facebook Ads,8.9,False
+LEAD-1916,2023-05-17,Google Ads,14.97,False
+LEAD-1917,2023-04-16,LinkedIn,29.95,False
+LEAD-1918,2023-12-13,Google Ads,13.08,False
+LEAD-1919,2023-01-15,Google Ads,13.57,False
+LEAD-1920,2023-05-08,Facebook Ads,10.74,False
+LEAD-1921,2023-01-06,Facebook Ads,11.49,True
+LEAD-1922,2023-07-23,LinkedIn,27.13,False
+LEAD-1923,2023-11-02,Google Ads,12.57,False
+LEAD-1924,2023-06-20,Indicação,0.0,False
+LEAD-1925,2023-07-01,Indicação,0.0,True
+LEAD-1926,2023-11-03,Orgânico,0.0,True
+LEAD-1927,2023-01-03,Google Ads,15.72,False
+LEAD-1928,2023-07-22,LinkedIn,21.32,False
+LEAD-1929,2023-01-22,LinkedIn,22.6,False
+LEAD-1930,2023-06-23,Orgânico,0.0,False
+LEAD-1931,2023-06-12,Orgânico,0.0,False
+LEAD-1932,2023-05-14,Google Ads,12.26,False
+LEAD-1933,2023-05-24,Orgânico,0.0,True
+LEAD-1934,2023-05-25,Indicação,0.0,False
+LEAD-1935,2023-05-16,Facebook Ads,9.74,False
+LEAD-1936,2023-09-09,Orgânico,0.0,False
+LEAD-1937,2023-12-03,LinkedIn,24.4,False
+LEAD-1938,2023-01-28,Google Ads,12.22,False
+LEAD-1939,2023-12-28,Facebook Ads,8.46,False
+LEAD-1940,2023-09-11,Google Ads,14.14,False
+LEAD-1941,2023-09-06,Facebook Ads,8.45,False
+LEAD-1942,2023-03-17,Google Ads,12.56,False
+LEAD-1943,2023-04-03,Orgânico,0.0,True
+LEAD-1944,2023-05-20,LinkedIn,26.63,False
+LEAD-1945,2023-01-03,Facebook Ads,10.28,False
+LEAD-1946,2023-02-09,Google Ads,14.99,False
+LEAD-1947,2023-06-18,Google Ads,16.09,False
+LEAD-1948,2023-07-21,Facebook Ads,11.72,False
+LEAD-1949,2023-06-15,Google Ads,12.49,False
+LEAD-1950,2023-12-04,Facebook Ads,10.51,False
+LEAD-1951,2023-12-03,Google Ads,17.82,False
+LEAD-1952,2023-08-20,Facebook Ads,10.93,False
+LEAD-1953,2023-10-19,Google Ads,17.18,False
+LEAD-1954,2023-05-25,Facebook Ads,8.22,False
+LEAD-1955,2023-11-05,Facebook Ads,9.6,False
+LEAD-1956,2023-07-24,Google Ads,17.11,False
+LEAD-1957,2023-07-26,Google Ads,16.52,False
+LEAD-1958,2023-03-03,Google Ads,16.81,False
+LEAD-1959,2023-06-08,Indicação,0.0,False
+LEAD-1960,2023-07-03,LinkedIn,28.32,False
+LEAD-1961,2023-09-08,Facebook Ads,9.55,False
+LEAD-1962,2023-11-04,Facebook Ads,11.03,False
+LEAD-1963,2023-11-11,Google Ads,15.78,False
+LEAD-1964,2023-09-20,Facebook Ads,9.85,False
+LEAD-1965,2023-12-18,Orgânico,0.0,True
+LEAD-1966,2023-09-27,LinkedIn,25.25,False
+LEAD-1967,2023-08-12,Google Ads,16.81,False
+LEAD-1968,2023-03-07,LinkedIn,23.0,False
+LEAD-1969,2023-08-07,Google Ads,12.29,False
+LEAD-1970,2023-01-24,Facebook Ads,10.04,False
+LEAD-1971,2023-08-26,LinkedIn,25.68,False
+LEAD-1972,2023-05-11,LinkedIn,27.69,False
+LEAD-1973,2023-12-05,Facebook Ads,11.14,False
+LEAD-1974,2023-01-24,Google Ads,17.26,False
+LEAD-1975,2023-10-28,Orgânico,0.0,True
+LEAD-1976,2023-08-19,LinkedIn,22.65,True
+LEAD-1977,2023-04-06,Google Ads,12.47,True
+LEAD-1978,2023-05-13,Orgânico,0.0,False
+LEAD-1979,2023-10-01,Google Ads,14.37,False
+LEAD-1980,2023-12-02,Facebook Ads,10.77,False
+LEAD-1981,2023-11-05,Orgânico,0.0,False
+LEAD-1982,2023-11-12,Facebook Ads,10.7,False
+LEAD-1983,2023-07-22,Orgânico,0.0,False
+LEAD-1984,2023-03-11,Google Ads,12.67,False
+LEAD-1985,2023-04-07,Orgânico,0.0,False
+LEAD-1986,2023-11-29,Google Ads,13.45,False
+LEAD-1987,2023-10-03,Google Ads,13.81,False
+LEAD-1988,2023-08-31,Facebook Ads,8.47,True
+LEAD-1989,2023-12-26,Facebook Ads,9.94,False
+LEAD-1990,2023-08-19,LinkedIn,22.01,False
+LEAD-1991,2023-07-20,Google Ads,12.05,False
+LEAD-1992,2023-08-10,Indicação,0.0,True
+LEAD-1993,2023-10-24,LinkedIn,25.54,False
+LEAD-1994,2023-09-07,Facebook Ads,10.05,False
+LEAD-1995,2023-12-14,Indicação,0.0,True
+LEAD-1996,2023-04-29,Orgânico,0.0,False
+LEAD-1997,2023-08-05,LinkedIn,25.53,False
+LEAD-1998,2023-11-28,Facebook Ads,9.89,False
+LEAD-1999,2023-11-27,Facebook Ads,10.79,False
+LEAD-2000,2023-05-28,Orgânico,0.0,False
